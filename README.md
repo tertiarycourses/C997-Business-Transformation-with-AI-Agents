@@ -1,88 +1,92 @@
+<div align="center">
+
 # Business Transformation with AI Agents
 
-Pick one business idea and carry it end to end with AI: research it, score it, model it, design its
-digital architecture, produce a marketing video and pitch deck for it, govern it — and finally automate
-the whole pipeline as an agentic AI workflow with a human review gate.
+**Lead your company's AI journey like a consultant: discover where AI agents pay off, prove it on real work, then transform how the company runs.**
+A hands-on course built on the Business Model Canvas, a five-step 90-day action plan and the SCALE framework, practised with the always-on AI agent Meta Muse.
+
+[![Register](https://img.shields.io/badge/Register-this%20course-D97757?style=for-the-badge)](https://www.tertiarycourses.com.sg/business-transformation-with-ai-agents.html)
+![Duration](https://img.shields.io/badge/Duration-2%20days%20%C2%B7%2015%20h-21201C)
+![Activities](https://img.shields.io/badge/Activities-3-D97757)
+![Version](https://img.shields.io/badge/Courseware-v2.0-3A7D7B)
+
+**[📝 Register for this course →](https://www.tertiarycourses.com.sg/business-transformation-with-ai-agents.html)**
+
+</div>
 
 | Course detail | Information |
 |---|---|
 | Course code | `C997` |
-| Programme | Non-WSQ |
 | Duration | 2 days · 15 hours (9:30am – 5:30pm daily) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/business-transformation-with-ai-agents.html) |
+| Activity Studio (live boards) | [alfredang.github.io/bcm](https://alfredang.github.io/bcm/): create a board in one click; everyone joins by QR code or Board ID, no login |
+| Meta Muse prompt templates | Download [activities/prompts.html](activities/prompts.html) and open it in a browser |
+| Meridian demo boards (read-only) | [Activity 1](https://alfredang.github.io/bcm/?join=meridian-activity-1) · [Activity 2](https://alfredang.github.io/bcm/?join=meridian-activity-2) · [Activity 3](https://alfredang.github.io/bcm/?join=meridian-activity-3): a finished board for the fictitious Meridian Services |
+| AI Coaching simulator (Topic 3) | [alfredang.github.io/AICoaching](https://alfredang.github.io/AICoaching/) |
+| AI Agent Security Lab (Topic 3) | [alfredang.github.io/AISecurity](https://alfredang.github.io/AISecurity/) |
+| Courseware version | v2.0 · 30 November 2026 · 235 slides |
 
 ## About the course
 
-This hands-on course shows business owners, managers and professionals how to drive business
-transformation with generative AI and AI agents. You choose **one business idea** on Day 1 and take it
-through **18 connected labs** — each lab consumes the artifact the previous one produced — ending with a
-capstone that automates the entire pipeline as an agentic workflow with human review.
-
-```
-Research → Evaluate → Design Thinking → Business Model Canvas → Architecture
-   → Script → Voiceover → Soundtrack → Video → Pitch deck
-      → Risk → Guardrails & Ethics → Action plan → KPIs → Comms → CAPSTONE (agentic workflow)
-```
+You act as the AI consultant inside your own company, through three phases: **Discover** where AI agents pay off (Business Model Canvas), **Prove** that one works here (a five-step 90-day plan with a real test on your own cases), then **Transform** the company (SCALE: stakeholders, org chart, roles, training, coaching, AI built into the process, token cost, security and governance). Every topic opens with a live poll, names the pain points companies hit, and Topics 2 and 3 end with a live recap poll. Groups work on one shared online board per activity (no login), let Meta Muse draft the inputs, and judge, refine and own the result.
 
 ## Learning outcomes
 
-1. Evaluate and investigate generative AI business strategies to identify viable opportunities compatible with organisational objectives.
-2. Develop action plans to implement business innovation with generative AI and design digital architectures to apply technologies across the business.
-3. Manage business innovation and facilitate information flow among stakeholders to review success and develop innovative ideas.
+- **LO1** (Discover: Find Where AI Agents Pay Off): Evaluate and investigate agentic AI and AI agents business strategies to identify viable opportunities compatible with organizational objectives.
+- **LO2** (Prove: Plan, Test and Evaluate AI Agents): Develop action plans to implement business innovation with agentic AI and design digital architectures to apply technologies across the business.
+- **LO3** (Transform: Lead the Company's AI Transformation): Manage business innovation and facilitate information flow among stakeholders to review success and develop innovative ideas.
 
 ## Topics covered
 
-1. **Introduction to Business Innovation and Generative AI** — predictive vs generative AI, the tool landscape, business value levers, investigating and scoring opportunities.
-2. **Designing Digital Architectures and Processes for Business Innovation** — Design Thinking, the Business Model Canvas, five-layer digital architecture, the AI content production pipeline, action planning.
-3. **Implementing and Managing Business Innovation with Generative AI Tools** — implementation best practices, legal/ethical/security issues, Singapore AI governance, KPIs, stakeholder communication, agentic automation.
+| Topic | Framework | What you learn |
+|---|---|---|
+| 1. Identifying Business Innovation Opportunities with Agentic AI and AI Agents (**Discover**) | **BMC** | Where companies get stuck; Rules → ML → Deep Learning → LLM; the Agent Stairway; tools and skills; what leaders say about AI agents; six always-on agents and the Meta Muse mini activity; Singapore and AgentSea; five ways humans and agents team up; use cases by function; the BMC with Meridian; capability gaps, value levers and scoring; choosing the first pilot. |
+| 2. Designing Digital Architectures and AI Agent Implementation Plans (**Prove**) | **90-Day Plan** | Pilot purgatory; set the goal and baseline; mine the process from dormant data; the decision layer and the company map in plain English; test before you trust (test set, four checks, replay → shadow → assist); owner, pilot and stop rule. |
+| 3. Managing AI-Driven Innovation, Governance and Stakeholder Collaboration (**Transform**) | **SCALE** | The picture of AI transformation, its pitfalls and success factors; AI readiness diagnostic; S buy-in; C sponsors, the CEO, DRIs and a staged rollout; A job redesign, AI coaching (mini activity and a team micro-drama) and training; L AI built into the process; E governance, access, token cost, AI security (AI Security Mini Activity) and the day-90 numbers. |
 
-## Labs
+**90-Day Action Plan**: 1 Set the goal · 2 Mine the process · 3 Plug in the agents · 4 Name the owner · 5 Run a 90-day pilot.
+**SCALE**: Story (buy-in) · Commanders (leaders and DRIs) · Augment people (jobs, coaching, training) · Loop information (AI in the process, feedback) · Evaluate (govern, secure, measure).
 
-### Topic 1 — Introduction to Business Innovation and Generative AI
+**Bonus topic (self-paced):** put Meta Muse to work: tune SOUL.md and MEMORY.md, build an AI transformation dashboard as a Muse Space and share it, then try two connector errands (a deal under S$100 and a Grab ride plan).
 
-1. [Compare Predictive and Generative AI on a Business Task](labs/lab-01-compare-predictive-and-generative-ai-on-a-business-task.md)
-2. [Map the Generative AI Tool Landscape](labs/lab-02-map-the-generative-ai-tool-landscape.md)
-3. [Research a Business Idea with Perplexity and NotebookLM](labs/lab-03-research-a-business-idea-with-perplexity-and-notebooklm.md)
-4. [Evaluate and Prioritise Your Business Idea](labs/lab-04-evaluate-and-prioritise-your-business-idea.md)
+## Activities
 
-### Topic 2 — Designing Digital Architectures and Processes for Business Innovation
+| # | Activity | Topic · LO | Materials | Output |
+|---|---|---|---|---|
+| 1 | **Business Model Canvas for AI Agents** | Topic 1 · LO1 | [Instructions PDF](<activities/activity-01-business-model-canvas-for-ai-agents/ACTIVITY-01-Instructions.pdf>) · [Open board](https://alfredang.github.io/bcm/?activity=opportunity) | Screenshot of your BMC |
+| 2 | **AI Agent 90-Day Action Plan** | Topic 2 · LO2 | [Instructions PDF](<activities/activity-02-ai-agent-90-day-action-plan/ACTIVITY-02-Instructions.pdf>) · [Open board](https://alfredang.github.io/bcm/?activity=actionplan) | Screenshot of your action plan board |
+| 3 | **Sustain and Operate with AI Agents (SCALE)** | Topic 3 · LO3 | [Instructions PDF](<activities/activity-03-sustain-and-operate-with-ai-agents-scale/ACTIVITY-03-Instructions.pdf>) · [Open board](https://alfredang.github.io/bcm/?activity=change) | Screenshot of your SCALE board |
 
-5. [GROUP ACTIVITY — Run a Design Thinking Sprint in Design Thinking Studio](labs/lab-05-group-activity-run-a-design-thinking-sprint-in-design-thinking-studio.md)
-6. [GROUP ACTIVITY — Build a Business Model Canvas in BMC Studio](labs/lab-06-group-activity-build-a-business-model-canvas-in-bmc-studio.md)
-7. [Design the Digital Architecture for Your Solution](labs/lab-07-design-the-digital-architecture-for-your-solution.md)
-8. [Script a Marketing Video for Your Business Idea](labs/lab-08-script-a-marketing-video-for-your-business-idea.md)
-9. [Create the AI Voiceover](labs/lab-09-create-the-ai-voiceover.md)
-10. [Generate the Background Soundtrack with Suno](labs/lab-10-generate-the-background-soundtrack-with-suno.md)
-11. [Produce the Video with Kling and an AI Video Editor](labs/lab-11-produce-the-video-with-kling-and-an-ai-video-editor.md)
-12. [Build the Business Presentation with Your Video](labs/lab-12-build-the-business-presentation-with-your-video.md)
+Mini activities: Try Meta Muse (Topic 1, 20 min, first section of the Activity 1 instructions), AI Coaching, Micro-Drama and AI Security (Topic 3, 10 min each). Topic 3 tools: [AI readiness scorecard](<activities/activity-03-sustain-and-operate-with-ai-agents-scale/ai-readiness-scorecard.html>) and [token cost calculator](<activities/activity-03-sustain-and-operate-with-ai-agents-scale/token-cost-calculator.html>) (download and open in a browser; nothing is sent).
 
-### Topic 3 — Implementing and Managing Business Innovation with Generative AI Tools
+## Courseware
 
-13. [Risk-Assess Your Generative AI Pipeline](labs/lab-13-risk-assess-your-generative-ai-pipeline.md)
-14. [Define Security Guardrails and AI Ethics Principles](labs/lab-14-define-security-guardrails-and-ai-ethics-principles.md)
-15. [Develop the Implementation Action Plan](labs/lab-15-develop-the-implementation-action-plan.md)
-16. [Measure and Review Innovation Success](labs/lab-16-measure-and-review-innovation-success.md)
-17. [Build the Stakeholder Communication and Idea-Sharing Plan](labs/lab-17-build-the-stakeholder-communication-and-idea-sharing-plan.md)
-18. [CAPSTONE — Automate the Pipeline with an Agentic AI Workflow and Human Review](labs/lab-18-capstone-automate-the-pipeline-with-an-agentic-ai-workflow-and-human-review.md)
-
-See [labs/README.md](labs/README.md) for the tools used in each lab.
-
-## Courseware in this repository
-
-| Artifact | Files |
+| File | What it is |
 |---|---|
-| Slide deck (v1.0, 99 slides) | [PPTX](courseware/Business%20Transformation%20with%20AI%20Agents%20%28C997%29-v1.0.pptx) · [PDF](courseware/Business%20Transformation%20with%20AI%20Agents%20%28C997%29-v1.0.pdf) |
-| Lesson Plan | [DOCX](courseware/LP-Business%20Transformation%20with%20AI%20Agents%20%28C997%29.docx) · [PDF](courseware/LP-Business%20Transformation%20with%20AI%20Agents%20%28C997%29.pdf) |
-| Learner Guide | [DOCX](courseware/LG-Business%20Transformation%20with%20AI%20Agents%20%28C997%29.docx) · [PDF](courseware/LG-Business%20Transformation%20with%20AI%20Agents%20%28C997%29.pdf) · [Markdown](LG-Business%20Transformation%20with%20AI%20Agents%20%28C997%29.md) |
-| Labs | [labs/](labs/) — 18 step-by-step lab guides |
+| [Slide deck (.pptx)](<courseware/Business Transformation with AI Agents (C997)-v2.0.pptx>) · [PDF](<courseware/Business Transformation with AI Agents (C997)-v2.0.pdf>) | Trainer slides (235) |
+| [Lesson Plan (.docx)](<courseware/LP-Business Transformation with AI Agents (C997).docx>) · [PDF](<courseware/LP-Business Transformation with AI Agents (C997).pdf>) | Day-by-day schedule, 9:30am – 5:30pm |
+| [Learner Guide (.docx)](<courseware/LG-Business Transformation with AI Agents (C997).docx>) · [PDF](<courseware/LG-Business Transformation with AI Agents (C997).pdf>) · [Markdown](<LG-Business Transformation with AI Agents (C997).md>) | Concepts, frameworks and step-by-step activities |
+| [activities/](activities/) | One folder per activity with its Instructions PDF, plus the prompt templates |
 
-`tools/` holds the scripts that produced this courseware.
+## Repository structure
 
-## Distribution
+```
+courseware/      slide deck (.pptx + .pdf), Lesson Plan, Learner Guide
+activities/      one folder per activity (Instructions PDF), prompts.html, Topic 3 tools
+prompts/         offline copy of the Meta Muse prompt templates page
+LG-*.md          Markdown mirror of the Learner Guide
+```
 
-The courseware here is public for learners of this course. Trainer-only and source material is not
-published in this repository.
+## Course details
 
----
+| Item | Details |
+|---|---|
+| Title | Business Transformation with AI Agents |
+| Course code | C997 |
+| Duration | 2 days, 9:30am – 5:30pm; 15 hours |
+| Mode | Classroom, group activities on shared online boards |
+| Provider | Tertiary Infotech Academy Pte Ltd (UEN 201200696W) |
 
-Conducted by **Tertiary Infotech Academy Pte Ltd** (UEN 201200696W) · [www.tertiarycourses.com.sg](https://www.tertiarycourses.com.sg)
+## Contact
+
+Tertiary Infotech Academy Pte Ltd · [www.tertiarycourses.com.sg](https://www.tertiarycourses.com.sg) · enquiry@tertiaryinfotech.com · +65 6100 0613

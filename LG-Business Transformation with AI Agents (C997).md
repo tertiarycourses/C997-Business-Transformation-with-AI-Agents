@@ -1,717 +1,1493 @@
-# Business Transformation with AI Agents — Learner Guide
+# Learner Guide — Business Transformation with AI Agents
 
-**Course Code:** C997  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v1.0 · 2 October 2026**
+**C997 · Version 2.0 · 30 November 2026 · Tertiary Infotech Academy Pte Ltd**
 
-## Document Version Control Record
+# About This Course
 
-| Version | Date | Description of change | Author |
-| --- | --- | --- | --- |
-| 1.0 | 2 October 2026 | Initial release of the Business Transformation with AI Agents (C997) Learner Guide: 3 topics and 18 connected labs with step-by-step instructions, aligned to the v1.0 99-slide deck. | Tertiary Infotech Academy |
+Business Transformation with AI Agents (C997) is a two-day course for managers, business owners and innovation leads. Lead your company's AI journey like a consultant: discover where agents pay off, prove it on real work, then transform how the company runs.
 
-## Contents
+| Item | Details |
+|---|---|
+| Course | Business Transformation with AI Agents |
+| Course code | C997 |
+| Duration | 15 hours over 2 days, 9:30 am-5:30 pm (7.5 instructional hours a day); a 30-minute lunch is not counted. |
+| Provider | Tertiary Infotech Academy Pte Ltd (UEN: 201200696W) |
+| Activity Studio | https://alfredang.github.io/bcm/ (no login) |
+| Your case | Your own organisation, in every activity |
+| Worked demo | Meridian Services Pte Ltd (fictitious): one scenario per topic and a filled demo board per activity |
 
-- [Introduction](#introduction)
-- [Course Learning Outcomes](#course-learning-outcomes)
-- [Before You Start — Tools and Accounts](#before-you-start--tools-and-accounts)
-- [Topic 01 — Introduction to Business Innovation and Generative AI](#topic-01--introduction-to-business-innovation-and-generative-ai)
-  - [Lab 1 — Compare Predictive and Generative AI on a Business Task](#lab-1--compare-predictive-and-generative-ai-on-a-business-task)
-  - [Lab 2 — Map the Generative AI Tool Landscape](#lab-2--map-the-generative-ai-tool-landscape)
-  - [Lab 3 — Research a Business Idea with Perplexity and NotebookLM](#lab-3--research-a-business-idea-with-perplexity-and-notebooklm)
-  - [Lab 4 — Evaluate and Prioritise Your Business Idea](#lab-4--evaluate-and-prioritise-your-business-idea)
-- [Topic 02 — Designing Digital Architectures and Processes for Business Innovation](#topic-02--designing-digital-architectures-and-processes-for-business-innovation)
-  - [Lab 5 — GROUP ACTIVITY — Run a Design Thinking Sprint in Design Thinking Studio](#lab-5--group-activity--run-a-design-thinking-sprint-in-design-thinking-studio)
-  - [Lab 6 — GROUP ACTIVITY — Build a Business Model Canvas in BMC Studio](#lab-6--group-activity--build-a-business-model-canvas-in-bmc-studio)
-  - [Lab 7 — Design the Digital Architecture for Your Solution](#lab-7--design-the-digital-architecture-for-your-solution)
-  - [Lab 8 — Script a Marketing Video for Your Business Idea](#lab-8--script-a-marketing-video-for-your-business-idea)
-  - [Lab 9 — Create the AI Voiceover](#lab-9--create-the-ai-voiceover)
-  - [Lab 10 — Generate the Background Soundtrack with Suno](#lab-10--generate-the-background-soundtrack-with-suno)
-  - [Lab 11 — Produce the Video with Kling and an AI Video Editor](#lab-11--produce-the-video-with-kling-and-an-ai-video-editor)
-  - [Lab 12 — Build the Business Presentation with Your Video](#lab-12--build-the-business-presentation-with-your-video)
-- [Topic 03 — Implementing and Managing Business Innovation with Generative AI Tools](#topic-03--implementing-and-managing-business-innovation-with-generative-ai-tools)
-  - [Lab 13 — Risk-Assess Your Generative AI Pipeline](#lab-13--risk-assess-your-generative-ai-pipeline)
-  - [Lab 14 — Define Security Guardrails and AI Ethics Principles](#lab-14--define-security-guardrails-and-ai-ethics-principles)
-  - [Lab 15 — Develop the Implementation Action Plan](#lab-15--develop-the-implementation-action-plan)
-  - [Lab 16 — Measure and Review Innovation Success](#lab-16--measure-and-review-innovation-success)
-  - [Lab 17 — Build the Stakeholder Communication and Idea-Sharing Plan](#lab-17--build-the-stakeholder-communication-and-idea-sharing-plan)
-  - [Lab 18 — CAPSTONE — Automate the Pipeline with an Agentic AI Workflow and Human Review](#lab-18--capstone--automate-the-pipeline-with-an-agentic-ai-workflow-and-human-review)
-- [Putting It Together — The AIM Framework](#putting-it-together--the-aim-framework)
-- [Glossary](#glossary)
+## Learning Outcomes
 
+- LO1: Evaluate and investigate agentic AI and AI agents business strategies to identify viable opportunities compatible with organizational objectives. (In short: Discover: Find Where AI Agents Pay Off.)
+- LO2: Develop action plans to implement business innovation with agentic AI and design digital architectures to apply technologies across the business. (In short: Prove: Plan, Test and Evaluate AI Agents.)
+- LO3: Manage business innovation and facilitate information flow among stakeholders to review success and develop innovative ideas. (In short: Transform: Lead the Company's AI Transformation.)
 
-## Introduction
+## How the Course Runs
 
-This Learner Guide accompanies the course Business Transformation with AI Agents (C997), conducted by Tertiary Infotech Academy Pte Ltd. It provides the detailed, step-by-step instructions for all 18 hands-on labs, organised by the three course topics. Every lab maps to a Skills Framework ability or knowledge item and to one of the three learning outcomes, so completing the labs prepares you directly for the assessment.
+Use the current prompts: download activities/prompts.html from the course Activities folder, then open the downloaded file in a browser. It includes the early Muse mini activity and all three group activities. Fill the blanks, Copy prompt, then paste into Muse. The prompt text is also printed in this guide and the activity Instructions PDFs.
 
-Use this guide alongside the course slides and the lab files in the labs/ folder. The slides are deliberately visual and carry only each lab's objective, deliverable and verification step — the full numbered instructions live here in the Learner Guide.
+| Topic | Outcome | Activity (Meta Muse + group board) | Instructions |
+|---|---|---|---|
+| 1 · Identifying Business Innovation Opportunities with Agentic AI and AI Agents | LO1 | Activity 1 · Business Model Canvas for AI Agents | activities/activity-01 |
+| 2 · Designing Digital Architectures and AI Agent Implementation Plans | LO2 | Activity 2 · AI Agent 90-Day Action Plan | activities/activity-02 |
+| 3 · Managing AI-Driven Innovation, Governance and Stakeholder Collaboration | LO3 | Activity 3 · Sustain and Operate, SCALE | activities/activity-03 |
 
-All labs use generative AI tools on their free tiers. Sign up with your own account. Do not enter confidential, personal or client-identifying data into any public generative AI tool during this course; use fictitious or non-sensitive material for every exercise.
+Every activity is done in groups of 3-5 on one shared online board in the Activity Studio: one member (or the trainer) creates it and everyone joins with the Board ID or QR code; edits sync live. Your group types its answers into each block, can view a short example from Meridian Services, a fictitious worked-demo company, or open Meridian's full demo board, and can copy a ready-made Meta Muse prompt that drafts the whole board. At the end each member screenshots the group board or downloads it as PNG or PDF and keeps it as a record of the group's work.
 
+### Your Role: the AI Consultant Inside Your Company
 
-## Course Learning Outcomes
+Throughout the course you act as the AI consultant who leads your own company from first idea to company-wide change. Each topic answers one question your CEO will ask and ends with a group board you screenshot and keep.
 
-- LO1: Evaluate and investigate generative AI business strategies to identify viable opportunities compatible with organisational objectives.
-- LO2: Develop action plans to implement business innovation with generative AI and design digital architectures to apply technologies across the business.
-- LO3: Manage business innovation and facilitate information flow among stakeholders to review success and develop innovative ideas.
+| Phase | The CEO's question | What you do | Evidence |
+|---|---|---|---|
+| 1 · Discover | Where should we use AI agents first? | Hunt the pain points, read the business model, score the ideas. | Activity 1 · BMC · group board |
+| 2 · Prove | Does it actually work here, and is it worth it? | Set a baseline, test on real cases, plan a 90-day pilot with one owner. | Activity 2 · 90-day plan · group board |
+| 3 · Transform | How do we make it stick across the company? | Stakeholders, org chart, roles, training, process, cost and governance. | Activity 3 · SCALE · group board |
 
+### Meet Meridian: The Worked Example and Its Plan for AI Agents
 
-## Before You Start — Tools and Accounts
+Meridian Services Pte Ltd is fictitious and every figure is synthetic. Its 140 staff keep 30 commercial buildings running in Singapore. About 80 emails and WhatsApps arrive a day, each re-keyed into a ticket by hand at 18 minutes per request. In each topic you first watch Meridian take one phase, then your group does the same for your own company.
 
-**What you need**
+| Topic | Meridian's plan for AI agents |
+|---|---|
+| 1 · Discover | Map the business model, score the agent ideas and pick one: a triage agent that reads every request and opens the ticket. |
+| 2 · Prove | Pilot triage at 10 sites for 90 days: 18 to 11 minutes per request, SGD 39,000 in year 1, one owner and a stop rule. |
+| 3 · Transform | The day-90 numbers say scale: roll out to all 30 sites, redesign roles, train staff, govern the agents and budget the tokens. |
 
-- A laptop with a modern web browser (Chrome or Edge recommended) and a stable internet connection.
-- A personal email address you can use to register for the free tiers of the generative AI tools.
-- A general-purpose AI chat assistant — ChatGPT, Google Gemini or Claude (all have a free tier).
-- Perplexity for research with cited sources (free tier includes a limited number of deep research queries).
-- An AI image tool — Adobe Firefly or Microsoft Designer (both give free credits).
-- Gamma (gamma.app) for AI-generated presentations, and Canva for visual layout.
-- Suno for AI music, and CapCut or Descript for video editing.
-- A spreadsheet application — Microsoft Excel or Google Sheets — for the scoring and KPI labs.
+The slides are interactive: the course map and the SCALE navigator are clickable in slide-show mode. Each topic opens with a live poll, and Topics 2 and 3 close with a recap poll: scan the QR code on the slide to vote at alfredang.github.io/livepoll (or raise your hand) and watch the tally move. Each topic also names the pain points companies hit before it teaches the method.
 
-**Set up your accounts before Lab 1**
+> Work on your own organisation. Never put personal data (NRIC, phone numbers, customer names) or confidential figures on a board: boards are shared by link.
 
-Register for the tools above in advance so class time is spent on the business thinking rather than on sign-up screens. Free tiers change often; if a tool is unavailable on the day, the trainer will nominate an equivalent. The method taught in each lab matters more than the specific product.
 
-**Responsible use in every lab**
+# Topic 1 — Identifying Business Innovation Opportunities with Agentic AI and AI Agents
 
-- Never paste confidential, personal or client data into a public generative AI tool.
-- Treat every AI output as a draft: verify facts, figures and citations before you rely on them.
-- Check the licence terms of any generated image, music or video before any commercial use.
-- Record which tool produced which artifact — you will need this for governance.
-- Where an output will be published or sent to a customer, keep a human review step.
+LO1: Evaluate and investigate agentic AI and AI agents business strategies to identify viable opportunities compatible with organizational objectives.
 
-**How to work through a lab**
+## Topic 1 Pain Points: Where Companies Get Stuck
 
-- Read the objective and the 'What you'll build' statement so you know the deliverable before you start.
-- Follow the numbered steps in order; each lab builds on the artifact produced by the previous one.
-- Finish with the 'Test it' check — if it does not pass, revisit the step it points to.
-- Save every deliverable; each lab builds on the artifact produced by the previous one.
+McKinsey's State of AI survey (5 November 2025, 1,993 respondents) found that 88% of organisations use AI in at least one business function, yet only 39% report any enterprise-level EBIT impact. High performers were nearly three times as likely to have fundamentally redesigned workflows. The usual reasons the payoff never arrives:
 
+| Pain point | What it looks like |
+|---|---|
+| Tools before problems | The licences were bought first; now someone has to find a use. |
+| Ideas chosen by hype | The demo that wowed the board wins, not the process that bleeds hours every week. |
+| Data not ready | Records sit in inboxes, spreadsheets and people's heads: scattered, messy or off-limits. |
+| Nobody owns the result | The idea belongs to IT, so no one in the business answers for the number. |
+| No baseline | Nobody measured the 'before', so nobody can prove the 'after'. |
 
-## Topic 01 — Introduction to Business Innovation and Generative AI
+*Source: McKinsey, The state of AI in 2025 (5 Nov 2025): https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025*
 
-Predictive vs generative AI · GenAI tool landscape · evaluating business opportunities
+## 1.1 A Short History of AI
 
-**Key concepts**
+| Approach | Wider adoption (illustrative) | What changed |
+|---|---|---|
+| Rules | 1950s-1980s | People write explicit if-then rules and expert systems. |
+| Machine Learning | 1990s-2000s | Algorithms learn patterns from training examples for predictions or classifications. |
+| Deep Learning | 2010s | Multi-layer neural networks learn useful features; ImageNet (2012) is a landmark. |
+| LLM | 2020s | Large language models learn language patterns at scale; GPT-3 (2020) is a landmark. |
 
-- Predictive vs generative AI — Predictive AI scores and forecasts from historical data; generative AI creates new text, image, audio, video and code from a prompt.
-- How GenAI works — A foundation model is pre-trained on a large corpus, then aligned; at inference a prompt is turned into tokens and completed one token at a time.
-- Market momentum — The generative AI market is growing at a >35% CAGR; adoption has moved from experiment to core business process in under three years.
-- Where value comes from — Four value levers: revenue growth, cost and productivity, risk mitigation and sustainability.
-- The GenAI tool landscape — Text, image, speech and voice, music, video, digital human, 3D, office productivity, data analysis and IP tooling.
-- Evaluating an opportunity — Screen each idea for business value, feasibility, data readiness, risk and fit with organisational objectives before committing.
+This is a teaching progression of wider adoption, not a claim about invention dates. Machine learning and neural networks began earlier. Deep learning is a form of machine learning, and modern LLMs use deep neural networks. The approaches coexist: an agent may still use business rules, conventional software and databases.
 
+*Source: Krizhevsky et al., ImageNet Classification with Deep Convolutional Neural Networks (2012), proceedings.neurips.cc; Brown et al., Language Models are Few-Shot Learners (2020), https://arxiv.org/abs/2005.14165 ; IBM, History of Artificial Intelligence (checked 18 Nov 2026).*
 
-### Lab 1 — Compare Predictive and Generative AI on a Business Task
+### 2023 to 2026: four engineering lenses
 
-Focus: distinguish current predictive AI from emerging generative AI and describe where each creates business value.
+A teaching sequence of where practitioners focused their effort. The years are emphasis markers, not invention dates; each lens overlaps the others and each adds an architecture implication.
 
-Goal: Run the same customer-feedback data through a predictive framing and a generative framing, then contrast what each produces and when a business should reach for which.
+| Lens | Emphasis | Architecture implication |
+|---|---|---|
+| Prompt engineering | 2023 | Specify goal, audience, format and examples; version prompts like code. |
+| Context engineering | 2024 | Retrieve the right facts at the right time (RAG, memory); control what enters the context window. |
+| Harness engineering | 2025 | Wire tools, state, permissions, checks and logs around the model so it can act safely. |
+| AI agents | 2026 | Delegate outcomes; design human decision boundaries, evaluation and monitoring for autonomous work. |
 
-**What you'll build**
+### The Agent Stairway: From Answers to Results
 
-A one-page comparison table showing predictive vs generative output on the same business problem, with a recommendation on when to use each.   (Tools: ChatGPT, Google Gemini or Claude (free tier).)
+| Step | How the work is shared | Meridian example |
+|---|---|---|
+| Chatbot | Answers a message. It cannot act in your systems. | Explains the request policy. |
+| Agentic workflow | Runs fixed steps you designed; the model does each step and odd cases go to a person. | Every request is read and a ticket opened by a set flow. |
+| Agentic AI | Takes a goal, plans its own steps, chooses tools and checks the result. | Works out what a request needs and drafts the right ticket. |
+| AI agents | Persistent workers that watch for work and act within limits between your requests (always on). | Watches the inbox overnight and asks a coordinator only about exceptions. |
 
-**Step-by-step**
+A workflow follows steps you set. Agentic AI chooses its own steps toward a goal. AI agents keep doing it, always on. The big jump is from workflow to agentic AI: you stop scripting the steps and start delegating the goal, so the controls (permissions, checks, approvals) must grow with it.
 
-1. Open a GenAI chat assistant (ChatGPT, Gemini or Claude) and sign in with your own free account.
-2. Paste this set of five customer reviews for a Singapore cafe: two praising the coffee but criticising the wait, two on pricing, one on staff friendliness.
-3. PREDICTIVE framing — prompt: 'Classify each review as positive, negative or neutral and give the overall sentiment score.' Note the output is a label/score derived from existing data.
-4. GENERATIVE framing — prompt: 'Write a personalised 60-word reply to each reviewer in a warm brand voice, and draft three ideas to cut wait time.' Note the output is new content that did not exist before.
-5. TIP — be specific about ROLE, TASK, FORMAT and AUDIENCE. Compare 'write a reply' against 'You are a cafe owner. Write a 60-word reply to this reviewer in a warm, apologetic tone that offers a concrete fix.' The second prompt gives a usable answer; the first gives filler.
-6. Record in a table what each framing produced, what data it needed, and the business decision each one supports. Write one sentence on when your organisation should use each.
+*Source: Anthropic, Building effective agents (workflows vs agents): https://www.anthropic.com/research/building-effective-agents*
 
-**Test it**
+## 1.2 Always-On AI Agents: A Specialised Form of Agentic AI
 
-Your table clearly shows predictive AI producing a label or forecast from historical data, and generative AI producing new content — and you can justify which one fits a named task in your organisation.
+|  | Agentic AI | Always-on AI agent |
+|---|---|---|
+| What it is | The broad class of goal-directed AI that plans, uses tools and checks results | A specialised persistent implementation of those capabilities |
+| When it runs | May be started for one task or deployed as a continuing service | Keeps monitoring between user messages through event or schedule triggers |
+| How it behaves | Plans, acts, checks and repeats within defined limits | Maintains state, watches for work, performs permitted tasks and escalates for approval |
 
-> **Note:** A standalone copy of this lab is in labs/lab-01-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+This course focuses on the ALWAYS ON class: agents deployed to keep watching and working between your requests. More generally, an AI agent is a concrete software worker built with agentic capabilities; it can also be invoked for a single task. Persistence is a deployment choice, rather than a defining requirement of every AI agent. Examples here include an inbox watcher or an agent that checks deadlines on a schedule, within the permissions you give it.
 
----
+*Source: Anthropic, Building effective agents: https://www.anthropic.com/research/building-effective-agents (checked 18 November 2026).*
 
+### How an AI Agent Works
 
-### Lab 2 — Map the Generative AI Tool Landscape
+Give an agent a goal and boundaries. It uses relevant context and memory, selects a permitted tool, checks the result and decides the next step or escalates. For a service request it can extract the site and fault, draft a ticket and check required fields; a coordinator approves urgent routing. Autonomy depends on granted permissions and controls.
 
-Focus: survey generative AI tools across text, image, audio, video, digital human, productivity and data analysis.
+### Seven Components of an AI Agent
 
-Goal: Build a personal tool map by testing one tool in each of four modalities, so you can pick the right tool for a business need instead of defaulting to a chat assistant. These are the tools you will use for the rest of the course.
+| Component | What it does | Example in Claude Code |
+|---|---|---|
+| Model | Reasons and proposes the next action. | Opus, Sonnet, Haiku via /model |
+| Tools | Read records, calculate and act. | Read, Edit, Bash and MCP tools |
+| Skills | Reusable procedures and checks. | .claude/skills/<name>/SKILL.md |
+| Memory | Approved facts carried across tasks. | Auto memory (MEMORY.md) |
+| Knowledge base | Curated documents and evidence. | Repo, docs and @-mentioned files |
+| Instructions | Goal, policy and expected output. | Your prompt and CLAUDE.md |
+| Runtime controls | Loop, permissions, limits and logs. | Permissions, hooks and settings.json |
 
-**What you'll build**
+*Source: Anthropic, Claude Code documentation: https://code.claude.com/docs/en/features-overview*
 
-A tool map listing at least eight GenAI tools by modality, each with its business use case, pricing tier and one limitation you observed.   (Tools: ChatGPT/Gemini/Claude, Perplexity, Adobe Firefly or Microsoft Designer, Suno, Canva.)
+### Tools and Skills
 
-**Step-by-step**
+Tools act; skills guide the work. A tool is a callable operation the agent is permitted to use. A skill is a reusable procedure that tells the agent how to do a job well and how to check it. Permissions still govern what any agent may do with its tools.
 
-1. TEXT — use a chat assistant to draft a 100-word product announcement for a service in your industry.
-2. RESEARCH — use Perplexity to find two 2026 statistics about GenAI adoption in your industry, and capture the source links it cites.
-3. IMAGE — use Adobe Firefly or Microsoft Designer (free credits) to generate a hero image for that announcement. Record the exact prompt you used.
-4. AUDIO — use Suno to generate a 30-second background track. Note the licence terms shown for free-tier output.
-5. TIP — free tiers change constantly. Record for each tool: what the free tier allows, whether output carries a watermark, and whether commercial use is permitted. You will need this before publishing anything.
-6. Record each tool in a table (modality, tool, business use case, free vs paid, one limitation you hit), then add three more from the slides so your map covers video, digital human and office productivity.
+|  | Tool: a callable operation | Skill: a reusable procedure |
+|---|---|---|
+| Meridian example 1 | Read a new request from the shared inbox | How to triage a request and route it |
+| Meridian example 2 | Open a ticket in ServiceNow or book a technician's visit | What a complete ticket holds and how to check it |
 
-**Test it**
+## 1.3 Always-On AI Agents: Muse, Dots, Duet, Grok Bot, Cue and Gemini Spark
 
-Your tool map covers at least four modalities you tested first-hand plus three more from the slides, and for each tool you can name the business task it best supports and one limitation.
+### What Leaders Say About AI Agents
 
-> **Note:** A standalone copy of this lab is in labs/lab-02-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+| Leader | What they said |
+|---|---|
+| Sundar Pichai (CEO of Google and Alphabet) | “The conversation has gone from ‘Can we build an agent?’ to ‘How do we manage thousands of them?’” |
+| Satya Nadella (CEO of Microsoft) | “… agents now can reason over those live transactions along with petabytes of historical records in real time.” |
+| Jensen Huang (Founder and CEO of NVIDIA) | “The age of AI Agentics is here.” |
+| Bill Gates (Co-founder and former CEO of Microsoft) | “Agents are not only going to change how everyone interacts with computers. They’re also going to upend the software industry…” |
+| Ethan Mollick (Wharton professor) | “The shift from chatbot to agent is the most important change in how people use AI since ChatGPT launched.” |
 
----
+*Source: Sundar Pichai: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/; Satya Nadella: https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf; Jensen Huang: https://fortune.com/2025/01/07/nvidias-jensen-huang-says-ai-agents-are-a-multi-trillion-dollar-opportunity/; Bill Gates: https://www.gatesnotes.com/ai-agents; Ethan Mollick: https://www.oneusefulthing.org/p/a-guide-to-which-ai-to-use-in-the?action=share*
 
+### From OpenClaw to Hermes to Always-On Agents
 
-### Lab 3 — Research a Business Idea with Perplexity and NotebookLM
+Always-on agents arrived in three steps, each taking more of the set-up, the memory and the safety work off your desk. OpenClaw, the open-source agent that went viral in January 2026 (first called Clawdbot, then Moltbot), runs on your own machine and replies through messaging apps such as WhatsApp or Telegram: you wire it up and you own its security. Hermes Agent from Nous Research, also open source, remembers you across sessions and writes and improves its own skills as it works, on your laptop or a server. Hosted always-on agents such as Meta Muse, OpenAI Dots, Claude Duet, Grok Bot, Manus Cue and Gemini Spark are run for you: you sign in, connect your apps and approve each action. It is a shift in who runs the agent, not a product family tree, so choose by who hosts it, who holds the data and who approves each action.
 
-Focus: investigate business strategies, and the organisation's operating context, priorities, domain and environment, to identify business opportunities created by generative AI.
+*Source: Wikipedia, OpenClaw; CNBC, 2 February 2026; Nous Research, Hermes Agent, https://github.com/nousresearch/hermes-agent (checked 28 November 2026).*
 
-Goal: STAGE 1 OF THE PIPELINE. Choose the business idea you will carry through the whole course, then research it properly: Perplexity for the external market with cited sources, NotebookLM for synthesising the documents into a grounded briefing you can trust.
+Meta Muse (in Singapore since 27 October 2026) is the always-on agent used in all three activities. It connects to Gmail and Google Calendar, keeps watch on your inbox, nudges you before deadlines, builds small apps called Spaces from one prompt, and asks before sending or buying anything. Use read-only connector access where offered and approve every send yourself.
 
-**What you'll build**
+*[Figure: Meta Muse productivity prompts (Muse app, Singapore, November 2026)]*
 
-A research briefing on ONE chosen business idea: market size and trend, three competitors, the customer problem, and three verified sources — plus a NotebookLM notebook containing the underlying documents.   (Tools: Perplexity (Deep Research), Google NotebookLM, ChatGPT/Gemini/Claude.)
+| Agent | What it does | How to get it |
+|---|---|---|
+| Meta Muse (Meta) | Manages email, schedules and goals; asks before sending or buying; Gmail, Google Calendar and Instagram connectors. | In Singapore since 27 Oct 2026; core use is free, with optional subscriptions: Muse app (iOS / Android) or muse.ai. |
+| OpenAI Dots (OpenAI) | Ongoing responsibilities on its own cloud computer; plugins for email, calendar and files; schedules and an Activity view. | Rolling out to ChatGPT Pro and Business Premium. |
+| Claude Duet (Anthropic) | A morning brief, then checks every few hours; 6,000+ connectors; shows exactly what it will send, pay or sign and waits. | Research preview (21 Oct 2026): US Pro/Max via waitlist. |
+| Grok Bot (xAI) | A persistent cloud computer shared by your bots; apps, MCP and its own @mail.grokbot.com inbox; Auto Review gates sends. | x.ai/bot desktop or mobile app; check your plan's access. |
+| Manus Cue (Manus) | Agents with their own email, phone number, wallet and computer; calls, bookings and capped payments; agent teams in a group chat. | Early access since 28 Sep 2026: free with an invite code at cue.im (web, desktop, Android). |
+| Gemini Spark (Google) | Now called Task in the Gemini app: runs work on a schedule or after an event across Gmail, Docs and Drive; up to 15 tasks at once; asks before it sends, buys or deletes. | Launched 19 May 2026. In Singapore: Google AI Pro or Ultra, a personal Google account, age 18+; Gemini web, mobile or Mac app. |
 
-**Step-by-step**
+Compared side by side: Meta Muse and OpenAI Dots run a single agent; Grok Bot and Manus Cue run teams of agents; Anthropic has not said for Claude Duet; Gemini Spark runs up to 15 tasks in parallel. Muse's core use is free in Singapore and Cue is free for now with an invite code; Dots, Grok Bot, Duet and Gemini Spark need paid plans. Models and prices were checked on 31 Oct and 1 Nov 2026 (Google on 23 Nov 2026), and vendors change both without notice.
 
-1. CHOOSE YOUR IDEA — pick ONE business idea you will use for every remaining lab. Good candidates: an AI tutoring service, a sustainable food brand, an AI customer-support assistant, a wellness app, or a service from your own organisation. Write it in one sentence: 'A <product/service> for <customer> that <solves what>.'
-2. PERPLEXITY — open perplexity.ai, select Deep Research mode, and prompt: 'Research the market for <your idea> in Singapore and Southeast Asia. Cover market size, growth trend, the top three competitors and what customers complain about. Cite your sources.'
-3. TIP — Perplexity is only as good as its sources. Open at least THREE cited links and confirm the claim actually appears there. AI-cited statistics are frequently misattributed; an unverified number in a board paper destroys your credibility.
-4. Run two follow-up prompts to go deeper: 'Who is the ideal customer and what do they pay today?' and 'What regulation or risk affects this market in Singapore?'
-5. NOTEBOOKLM — open notebooklm.google.com, create a notebook named after your idea, and add your sources: paste the Perplexity findings, upload any PDF or report you found, and add relevant web links.
-6. TIP — NotebookLM answers ONLY from the sources you give it, which is why it hallucinates far less than an open chat assistant. Every answer carries an inline citation — click it to jump to the exact passage. Use Perplexity to FIND sources, NotebookLM to REASON over them.
-7. In NotebookLM ask: 'What is the core customer problem?', 'What are the three biggest risks to this idea?' and 'Where do my sources disagree?' Then generate the Briefing Doc from the Studio panel.
-8. Write your research briefing on one page: the idea in one sentence, market size and trend, three competitors, the customer problem in the customer's own words, three verified sources, and the three biggest risks.
+*Source: Meta Newsroom, 27 Oct 2026; ChatGPT Learn: Get started with your dot; Anthropic: Introducing Claude Duet; xAI docs: Grok Bot computer and apps; cue.im; Google: The Gemini app becomes more agentic, 19 May 2026; Gemini Apps Help: Manage your tasks; BULDRR comparison, 22 Oct 2026.*
 
-**Test it**
+### Mini Activity: Try Meta Muse (20 minutes)
 
-Your briefing fits one page, every statistic traces to a source you personally opened, and your NotebookLM notebook answers the core-problem question with an inline citation.
+Right after the six always-on agents are introduced, try Meta Muse in three simple steps: connect it to your email, ask for your most important emails, then ask it for a 15-second social media ad presented by an AI human avatar. Muse can talk to you through a live avatar, but it may not render a finished video; if it cannot, it gives you the script, timings and avatar brief to produce the ad in a video tool.
 
-> **Note:** A standalone copy of this lab is in labs/lab-03-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+### Mini step 1: Connect Muse to your email
 
----
+- Open Muse (phone app or muse.ai), then Settings > Connectors > Connect beside Gmail and finish the Google sign-in.
+- No Muse yet? Install 'Muse from Meta' or open muse.ai, sign in with your Facebook (Meta) account and redeem the invite code H1KWDZ.
+- Choose read-only access where offered. Muse must ask before it sends anything.
+- No Facebook account? Pair with a partner; never sign in with someone else's account.
 
+- iPhone · App Store: https://apps.apple.com/sg/app/muse-from-meta/id6760173601
+- Android · Google Play: https://play.google.com/store/apps/details?gl=sg&id=com.facebook.aura
+- Laptop · muse.ai: https://muse.ai/
 
-### Lab 4 — Evaluate and Prioritise Your Business Idea
+```text
+Which email account are you connected to? Tell me what you can do in it, and what you will always ask me before doing.
+```
 
-Focus: evaluate opportunities for viability, applicability to the organisation and compatibility with business goals.
+Check: Gmail shows as connected, and Muse says it will not send anything without your approval.
 
-Goal: STAGE 2 OF THE PIPELINE. Stress-test the idea from Lab 3 against alternatives using an explicit scoring rubric, so the decision to proceed can be defended to management rather than being a matter of taste.
+### Mini step 2: Ask for your most important emails
 
-**What you'll build**
+- Let Muse read your inbox and pick out what needs you today. Nothing in the mailbox should change.
 
-A scored opportunity register comparing your chosen idea against five alternatives on business value, feasibility, data readiness, risk and strategic fit — with a defended recommendation.   (Tools: ChatGPT/Gemini/Claude, Excel or Google Sheets.)
+```text
+What are my most important emails right now? List the top five, with one line each on why it matters and what I should do next. Skip newsletters, promotions and automatic alerts. Do not send, archive or delete anything.
+```
 
-**Step-by-step**
+Check: Five emails ranked, each with a reason and a next action; nothing in your mailbox changed.
 
-1. List your chosen idea from Lab 3 plus five alternatives — draw on Lab 2's tool map and your own operational pain points.
-2. Create a scoring table with five criteria: business value, feasibility, data readiness, risk (reverse-scored) and strategic fit. Score each idea 1-5 on every criterion.
-3. TIP — use the assistant as a CHALLENGER, not a cheerleader. Prompt: 'Act as a sceptical investor. For each of these six ideas, give the single strongest reason it would fail and the data I would need to disprove that.' Chat assistants agree too readily; you must explicitly ask them to argue against you.
-4. Adjust your scores with what the challenge surfaced. Note any score you did NOT change and why — defending a score is as valuable as revising it.
-5. Weight the criteria to match your organisation's current mandate (for example business value x2 if growth is the priority) and compute a weighted total per idea.
-6. Rank all six, confirm or replace your Lab 3 choice, and write one sentence linking the winner to a named organisational objective. Record why the bottom idea was rejected — a defensible decision documents its discards.
+### Mini step 3: Make a 15-second social media ad
 
-**Test it**
+- Pick a product or service you are allowed to promote. Ask Muse for a 15-second ad presented by an AI human avatar.
+- Label AI-generated content and check every product claim before anything is posted.
 
-Your register scores all six ideas on the five weighted criteria, your chosen idea maps to a named organisational objective, and you can explain why the lowest-ranked idea was rejected.
+```text
+Create a 15-second social media video ad for [your product or service], presented by an AI human avatar, for [your target customers]. Hook them in the first 3 seconds, show one clear benefit, and end with one call to action. If you cannot make the video here, give me the script with timings (0-3 s, 3-12 s, 12-15 s), the avatar's look and voice, and the on-screen text.
+```
 
-> **Note:** A standalone copy of this lab is in labs/lab-04-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+Check: A 15-second video, or a script whose timings add up to 15 seconds, with a hook, one benefit and a call to action.
 
----
+Debrief: what did the agent know, which access did it need, and which decision stayed with you? Use your own authorised account or the trainer's non-confidential demonstration; do not use another learner's login. Label AI-generated ads and check every product claim before anything is posted.
 
+## 1.4 Singapore Government News
 
-## Topic 02 — Designing Digital Architectures and Processes for Business Innovation
+- IMDA published the world's first Model AI Governance Framework for Agentic AI at Davos on 22 January 2026; version 1.5 (20 May 2026) folded in feedback from more than 60 organisations. Four dimensions: assess and bound the risks upfront; make humans meaningfully accountable; implement technical controls and processes; enable end-user responsibility.
+- Enterprise Singapore's Champions of AI programme (27 October 2026) starts with 24 companies including DBS, OCBC, UOB, ST Engineering, Singapore Airlines and PSA, each building an enterprise-wide AI transformation roadmap. In its pilot, more than 280 small businesses applied agentic AI tools in marketing, sales and customer service.
+- Synapxe's AgentSea platform (built with AWS) let public healthcare staff create more than 12,000 AI agents within three months of its May 2026 launch; over 80,000 healthcare professionals can build agents in plain language, and 300+ agents are shared for colleagues to reuse. A National Heart Centre cardiologist's agent summarises patient histories before clinic, halving 40+ minutes of daily pre-clerking; KK Women's and Children's Hospital uses an agent to generate daily staff rosters. Guardrails reject requests for card or ID numbers, and MOH's AI in Healthcare Guidelines keep professional judgment with people: agents prepare the work, clinicians decide.
 
-Business Model Canvas · Design Thinking · digital architecture · action planning
+*Source: IMDA, Artificial Intelligence in Singapore (imda.gov.sg); Enterprise Singapore media release, 27 Oct 2026; The Straits Times, 24 Aug 2026.*
 
-**Key concepts**
+## 1.5 Five Scenarios of Human-AI Agent Collaboration
 
-- Business planning methodologies — The Business Model Canvas, Value Proposition Canvas and Design Thinking give innovation a repeatable structure.
-- AI-powered Business Model Canvas — Use GenAI to draft and stress-test each of the nine blocks, then validate the assumptions with evidence.
-- Design Thinking with GenAI — Empathise, Define, Ideate, Prototype and Test — GenAI accelerates every stage, especially ideation and prototyping.
-- Digital architecture layers — Data, model, orchestration, application and governance layers describe where AI sits in the business.
-- Integration patterns — Chat assistant, RAG over company documents, workflow automation and autonomous agents are the four common patterns.
-- From design to action plan — An action plan names the owner, milestone, resource, risk and success measure for every initiative.
+| Scenario | What it looks like | Where you see it |
+|---|---|---|
+| 1 · One human, one agent | A personal agent works your inbox and calendar overnight. | Meta Muse, OpenAI Dots, Claude Duet |
+| 2 · Many humans, one agent | One front-line agent answers every customer and hands hard cases to people. | Klarna's assistant: 2.3 million chats in its first month (Feb 2024) |
+| 3 · One human, many agents | Specialist agents work in parallel; the founder approves hand-offs. | Research, writing and design agents run by one person |
+| 4 · Many humans, many agents | Everyone builds and runs agents toward shared goals. | Singapore public healthcare: 12,000+ AgentSea agents |
+| 5 · Company to company | A buyer's agent negotiates with a supplier's agent; people sign off. | Agents with their own email, phone and wallet |
 
+### AI Agents as the Interface to Software and SaaS
 
-### Lab 5 — GROUP ACTIVITY — Run a Design Thinking Sprint in Design Thinking Studio
+Instead of navigating many software screens, a person describes a task to an AI agent. The agent selects configured tools, sends permitted requests to the relevant software and reports the result. An API exposes application functions; MCP standardises how tools are described and called, often with a server that wraps an existing API. MCP does not bypass authentication or the software's permissions.
 
-Focus: apply a human-centred business planning methodology, accelerated by generative AI, to move from user problem to tested concept.
+| Example request | What the agent does | Business benefit |
+|---|---|---|
+| Sales: Find overdue follow-ups and create CRM tasks for account owners. | Read permitted CRM records, identify overdue follow-ups, create assigned tasks and report the task IDs. | Less screen navigation; new staff can work through a familiar task description. |
+| HR: Check my leave balance and prepare a request for next Friday. | Read the authorised employee balance, check the policy and prepare a leave request for the manager. | Faster routine HR self-service; the manager retains the approval decision. |
+| Finance: List overdue invoices and draft reminders for my approval. | Retrieve invoice status from the accounting system, prepare a review list and draft messages without sending. | Less manual searching and re-keying; finance staff review exceptions and approve sends. |
 
-Goal: Before modelling the business, understand the USER. In teams of 3-5, run all five Design Thinking stages on the researched idea using the course's Design Thinking Studio ed-tool, with AI accelerating each stage and real people correcting it.
+These are illustrative configured workflows, not integrations supplied automatically by every agent. Faster onboarding is a benefit to test: staff still need the company's rules, judgement and approval responsibilities. Another example is a meeting assistant that checks calendars and proposes an appointment through a calendar API; inviting others needs the user's approval.
 
-**What you'll build**
+*Source: MCP tools specification: https://modelcontextprotocol.io/specification/2025-06-18/server/tools ; Microsoft Graph calendar API: https://learn.microsoft.com/en-us/graph/api/user-post-events?view=graph-rest-1.0 (checked 18 November 2026).*
 
-A completed five-stage Design Thinking workspace: an empathy map, one 'How might we' problem statement, twenty ideas narrowed to three, a prototype concept and a test plan — all captured in the shared studio.   (Tools: Design Thinking Studio (https://alfredang.github.io/designthinking/), ChatGPT/Gemini/Claude, your Lab 3 NotebookLM notebook.)
+### A Service Agent: Knowledge, Live Data and Action
 
-**Step-by-step**
+An online-store customer asks: 'Where is my order, and can I change the delivery address?' A knowledge-only chatbot might explain the delivery policy. A configured service agent can complete a longer workflow:
 
-1. FORM GROUPS of 3-5 (keep the same teams for Labs 5 and 6). Agree which team member's Lab 3 business idea the group will work on.
-2. One member opens Design Thinking Studio at https://alfredang.github.io/designthinking/ and creates the workspace, then shares the QR code or link so the whole team joins and edits live.
-3. EMPATHISE — use the built-in empathy map with its Says / Thinks / Does / Feels quadrants. Prompt an assistant: 'Generate a user persona and five interview questions for <the idea>, based on <your Lab 3 findings>.' Add its output as sticky notes.
-4. TIP — then talk to a REAL person. Have one team member answer as an actual user (or interview someone outside the group) and CORRECT the AI's persona with what you actually hear. GenAI accelerates empathy work; it cannot replace contact with a real user.
-5. DEFINE — cluster the empathy notes and converge on ONE problem statement in the form 'How might we <verb> for <persona> so that <outcome>?'. Use the voting feature to pick it.
-6. IDEATE — prompt the assistant for twenty divergent ideas, add them as notes, then have the team VOTE to converge on the three most promising on feasibility and impact.
-7. PROTOTYPE — describe the winning idea concretely: what the user sees, does and gets. Sketch the screen or service flow and capture it in the Prototype stage.
-8. TEST — write a test plan naming what you would measure, with whom, and crucially what result would KILL the concept. A test that cannot fail is not a test.
-9. Capture the workspace (screenshot or share link). The problem statement and winning concept feed straight into your Business Model Canvas in Lab 6.
+1. Search the approved knowledge base for the current delivery and address-change rules; explain the relevant rule.
+2. Verify the customer and use an authorised order-system tool to check this order's dispatch status.
+3. If the policy and permissions allow a change, confirm the new address, update it and provide a confirmation. If the parcel has already dispatched or the case is unusual, create a support ticket and hand over to a person.
 
-**Test it**
+Business benefits include after-hours service, repetitive work without human fatigue and a consistent approved workflow. Additional agent instances can run the same workflow for more customers in parallel. Each customer's session and permissions must stay separate, while the instances use common live order state and duplicate-action checks. Scaling is not unlimited: hosting, API quotas, costs, monitoring and human exception-handling capacity still matter.
 
-Your team's studio workspace has an artifact in all five stages, the empathy map was corrected by a real person's input rather than left as the AI's draft, your problem statement follows the 'How might we' form, and your test plan names a specific measurable signal that would disprove the concept.
+### Multi-Agent Video Production Team
 
-> **Note:** A standalone copy of this lab is in labs/lab-05-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+A human producer briefs the team: 'Create a 30-second product-launch video for this audience, using this offer, brand guide and budget.' Specialist agents share one approved brief and a common asset folder:
 
----
+1. The script agent drafts the story, script and shot list. The human producer approves the script and spending cap before production.
+2. Visual and voice/music agents work in parallel on the approved shots, narration and soundtrack. They keep versioned files in the shared project folder.
+3. The editing agent assembles clips, captions and audio using connected production tools.
+4. A separate review agent checks facts, brand consistency, captions, continuity and the media-rights checklist. It flags issues for correction; its review does not replace human judgement.
+5. The human producer reviews the final video and approves release before anything is published.
 
+This team can reduce hand-off time and run asset work in parallel. Reuse approved instructions for the next campaign or add agent instances for more projects, while keeping each project's assets, permissions and budget separate. Measure turnaround, revision time, cost and quality. API/MCP automation depends on the production platforms exposing the necessary actions; a human can perform an unsupported step.
 
-### Lab 6 — GROUP ACTIVITY — Build a Business Model Canvas in BMC Studio
+### Where Agents Pay Off, Function by Function
 
-Focus: apply a business planning methodology and design how GenAI supports each part of the business model.
+Look for work that is high-volume, rule-guided and easy to check. These are illustrative patterns, not vendor claims; your pain-point hunt finds your own.
 
-Goal: STAGE 3 OF THE PIPELINE, worked as a GROUP. In teams of 3-5, build a complete nine-block Business Model Canvas together in real time using the course's BMC Studio ed-tool, with AI drafting and challenging the content and the six canvas rules keeping it sharp.
+| Function | An agent can | A person still |
+|---|---|---|
+| Sales | Qualify leads overnight and draft the follow-up | Sends it and owns the relationship |
+| Customer service | Answer, check order status and hand hard cases over | Handles complaints, refunds and premium clients |
+| Finance | Match invoices to orders and flag exceptions | Approves payments and exceptions |
+| HR | Screen applications against criteria and book interviews | Decides who is hired |
+| Operations | Triage requests, plan schedules, chase overdue jobs | Approves dispatch and handles emergencies |
+| Marketing | Draft campaign variants and report weekly what worked | Sets the brand voice and approves release |
 
-**What you'll build**
+## 1.6 What the Business Model Canvas Shows
 
-A collaborative nine-block Business Model Canvas in BMC Studio (shareable Canvas ID), annotated with where GenAI creates value in each block, plus the three riskiest assumptions and how the team would test them.   (Tools: BMC Studio (https://alfredang.github.io/bcm/), ChatGPT/Gemini/Claude, your Lab 3 NotebookLM notebook.)
+The Business Model Canvas (BMC) maps how a company creates, delivers and captures value across nine connected blocks. Start with who is served and why they choose you; link channels and relationships to the activities, resources and partners needed; then check revenue and costs. AI agents may improve several blocks, but the whole model must still make sense.
 
-**Step-by-step**
+| BMC block | Meaning | Meridian agent use and benefit |
+|---|---|---|
+| Customer Segments | Who the business serves | Building managers need fast status updates; premium clients keep a named human. A routine service agent frees account managers for complex client needs. |
+| Value Propositions | Why customers choose it | Triage drafts tickets and tracks requests around the clock. Faster acknowledgement and clearer job status; urgent faults still escalate to people. |
+| Channels | How the business reaches customers | Agents draft email and WhatsApp replies and prepare portal updates. More consistent updates across channels; coordinators approve sends during the pilot. |
+| Customer Relationships | How customers are supported and retained | Routine status queries go to the agent; complaints and refunds go to coordinators. Responsive service with a reachable human; the service-desk head owns quality. |
+| Revenue Streams | How the business earns money | Test a premium two-hour response tier; faster updates may protect renewals. A possible SGD 6,000/month uplift is an assumption to validate, not booked revenue. |
+| Key Activities | What the business must do well | Agents draft triage tickets, propose schedules and compile client reports. Less re-keying and reporting work; supervisors retain dispatch decisions. |
+| Key Resources | The assets and know-how it needs | Use permitted tickets, technician notes and coordinator routing knowledge. Make operational knowledge reusable; clean and mask data before access. |
+| Key Partners | The external parties it relies on | Ticketing vendor, agent platform and building owners agree data/API access. Connect the service workflow with clear access rights and partner responsibilities. |
+| Cost Structure | What running the business costs | Budget SGD 39,000 in year one for licences, integration, training and change. Test whether time saved exceeds full costs; include human review and assurance. |
 
-1. WHAT A GOOD CANVAS LOOKS LIKE — read the six rules before you start. (1) Be SPECIFIC: 'busy working parents in Singapore with children aged 4-8' beats 'families'. (2) Every block must be TESTABLE — if no evidence could disprove it, it is a slogan, not a business model. (3) The nine blocks must be CONSISTENT: revenue must come from the segment you named, through the channel you listed. (4) Keep it to 3-5 notes per block; a canvas crammed with everything says nothing. (5) Write in the CUSTOMER's language, not internal jargon. (6) It is a HYPOTHESIS, not a plan — mark what is ASSUMED versus EVIDENCED.
-2. FORM GROUPS of 3-5. Agree which team member's Lab 3 business idea the group will model, and appoint one person as the canvas owner.
-3. The owner opens BMC Studio at https://alfredang.github.io/bcm/ and creates a new canvas named after the idea. Share the Canvas ID, invite link or QR code with the team — everyone joins the SAME canvas and you will see each other's initials appear live.
-4. Read the built-in Strategyzer prompt questions shown in each block — they are there to spark the discussion. Start with CUSTOMER SEGMENTS and VALUE PROPOSITIONS; every other block depends on getting these two right.
-5. Work the canvas as a team: add sticky notes with a title, description, category tag and priority. Divide the nine blocks among members, then review each other's blocks — the value of the group activity is the challenge, not the speed.
-6. BRING IN AI — prompt an assistant: 'Act as a business model strategist. Draft a Business Model Canvas for <the idea, one sentence, plus the key findings from Lab 3>. Cover all nine blocks. For each block state the ASSUMPTION you are making and how it could be tested.' Add its best suggestions to the canvas as notes.
-7. TIP — feed it your Lab 3 research in the prompt. An assistant given real market findings produces a specific canvas; one given only the idea returns a generic template you could have written yourself. Context is what separates a useful draft from filler.
-8. Review every block against the six rules. GenAI drafts confidently but generically — as a group, REWRITE at least four blocks with specifics only your research supports, especially Customer Segments, Value Propositions and Revenue Streams.
-9. For each of the nine blocks add one note: how generative AI could improve that block (for example AI-drafted proposals in Customer Relationships, or AI content generation in Channels).
-10. Check consistency across the whole canvas: does the revenue stream come from the named segment, through the named channel, using the named key resources? Fix any block that does not connect.
-11. VOTE as a team on the three riskiest assumptions, set their priority to high, and write how each could be tested cheaply within two weeks.
-12. Capture the finished canvas (screenshot or the shared Canvas ID link) — you will place it in your presentation in Lab 12. Present your canvas to the class in 3 minutes and take one challenge question.
+Read these proposed benefits as hypotheses. Faster replies do not guarantee retention or new revenue. The predictor is a future option, parked until its data is ready; the premium response tier also needs validation. Human approval remains on urgent jobs, complaints and refunds.
 
-**Test it**
+## 1.7 Meridian Services: The Scenario
 
-Your team's BMC Studio canvas has all nine blocks filled and mutually consistent, at least four blocks carry research-specific detail rather than the AI's generic draft, every block names a GenAI value-add, three high-priority assumptions are marked with a two-week test each, and every member contributed notes visible on the shared canvas.
+Meridian Services Pte Ltd is a fictitious Singapore facilities firm: 140 staff support 30 commercial buildings. About 80 emails and WhatsApps arrive daily; coordinators spend 38% of their time re-keying requests, each taking 18 minutes to handle. Meridian wants faster service without losing human care. All figures are synthetic.
 
-> **Note:** A standalone copy of this lab is in labs/lab-06-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+## 1.8 Why AI Projects Stall: Five Capability Gaps
 
----
+Deploy a model straight out of the box and five structural gaps appear at once:
 
+1. Private data: contracts, customer records and internal processes are blank to it.
+2. Internal language: 'active customer' or 'closed' may mean something different in your company.
+3. Live context: it does not know what changed a second ago.
+4. Ability to act: it has no permission to execute inside your systems.
+5. Guardrails: no permission controls, verification of results or audit trail.
 
-### Lab 7 — Design the Digital Architecture for Your Solution
+Like a brilliant graduate nobody onboards, the model stays stuck on day one. A business opportunity is viable only if you can close these gaps for it.
 
-Focus: design a digital architecture showing how AI technologies apply across the business.
+## 1.9 Investigating and Evaluating Opportunities
 
-Goal: Draw the end-to-end architecture for the solution across five layers, so the design shows data flow, integration points and governance controls rather than just a list of tool names.
+Analyse the business need before you pick technology. Gather evidence from five sources:
 
-**What you'll build**
+| Evidence | Questions | Example (a service desk) |
+|---|---|---|
+| Stakeholders | Who feels the pain? What does each want and fear? | Clients chase job status; coordinators fear replacement. |
+| Process | Trigger, steps, hand-offs, waits, rework, decisions? | 6 steps, 3 hand-offs, 38% of time re-keying. |
+| Data | What data exists, is it clean, current and permitted? | 5 years of tickets; tenant phone numbers must be masked (PDPA). |
+| Requirements | What must the solution do, testably, and who signs it off? | Draft a ticket within 1 minute; coordinator approves urgent jobs. |
+| Opportunity | Which objective does it move, by how much, at what cost and risk? | Handling time 18 to 11 minutes; same-day response objective. |
 
-A five-layer architecture diagram (data, model, orchestration, application, governance) with the integration pattern chosen and justified, and an explicit statement on whether confidential data leaves the organisation.   (Tools: Draw.io, Canva or a chat assistant with diagram output.)
+Score each idea on value, feasibility and data readiness (1-5 each) and check it serves an organisational objective. Set a veto: a score of 1 on data or risk stops the idea whatever the total. Four value levers: revenue, cost, risk and experience.
 
-**Step-by-step**
+## Meridian Demo: Business Model Canvas (fictitious company)
 
-1. Choose your integration pattern: chat assistant, RAG over company documents, workflow automation, or autonomous agent. Write one line on why it fits your business idea.
-2. DATA layer — list the actual data sources the solution needs, who owns each, and whether any holds personal or confidential data.
-3. MODEL layer — name the model or service, and state whether data leaves your tenancy when it is called.
-4. ORCHESTRATION layer — describe what connects data to model: the prompt, the retrieval step, the workflow tool or the agent logic.
-5. APPLICATION layer — describe where the user actually interacts: a chat window, an intranet page, a Teams bot or an existing business system.
-6. GOVERNANCE layer — add the controls: access rights, the human review point, logging, and what data must never enter the model. Draw all five layers with arrows for data flow and export the diagram.
+Meridian Services Pte Ltd is a fictitious Singapore facilities firm: 140 staff keep 30 commercial buildings running. It receives about 80 emails and WhatsApps a day and its coordinators spend 38% of their time re-keying them into tickets; each request takes 18 minutes to handle. Its Topic 1 question: where on our business model would AI agents pay off first, and which idea do we park? Its canvas scores request triage 80, monthly client reports 75 and a repeat-fault predictor 24 (parked), and keeps a person on complaints, refunds and premium clients.
 
-**Test it**
+Meridian's filled Activity 1 board (read-only): https://alfredang.github.io/bcm/?join=meridian-activity-1. Open it, compare it with your own, then make every note about your own organisation. Meridian is fictitious and all its figures are synthetic.
 
-Your diagram shows all five layers with data-flow arrows, names at least one specific control in the governance layer, and states explicitly whether confidential data leaves the organisation's boundary.
+*[Figure: Meridian Services (fictitious): filled Activity 1 board in the Activity Studio]*
 
-> **Note:** A standalone copy of this lab is in labs/lab-07-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+## Activity 1 — Your Company's BMC in Groups of 3-5
 
----
+First meet the activity and its board: one shared nine-block Business Model Canvas per group, filled in five steps. The question each block answers is below.
 
+In groups of 3-5, join one shared board and create a nine-block BMC for one member's company; evaluate its AI agent opportunities.
 
-### Lab 8 — Script a Marketing Video for Your Business Idea
+Use nine connected business-model blocks to identify and evaluate where AI agents add value.
 
-Focus: chain generative AI tools into a repeatable content production process for the business.
+Board: https://alfredang.github.io/bcm/?activity=opportunity · 80 min · Screenshot of your BMC
 
-Goal: STAGE 4 OF THE PIPELINE. Write and storyboard a 60-second video script for the researched idea, comparing how three different assistants handle the same creative brief.
+| Block | Question | Example (fictional sample company) |
+|---|---|---|
+| Key Partners | Which partners hold the data, systems or AI platforms your agents need? | ServiceNow (ticketing vendor): Holds every service request since 2019; agent API access needs a contract addendum; Meta Muse / Google Workspace: Always-on agent reads Gmail and Calendar for 140 staff; Building owners: Share sensor feeds an agent can watch for faults. |
+| Key Activities | Which key activities could AI agents do, speed up or watch over? | Request triage (agent): Agent reads 80 emails and WhatsApps a day, drafts tickets; coordinators approve; Technician scheduling: Agent proposes routes; supervisor confirms; Monthly client reports: Agent drafts from tickets; account manager reviews. |
+| Key Resources | Which data and know-how would make your agents smart about your business? | 5 years of closed tickets: Root causes and repeat faults per site: fuel for a predictor agent; Technician photos and voice notes: Thousands in WhatsApp groups, never searched; Senior coordinator know-how: Which clients need a call, not an email. |
+| Value Propositions | What new or better value can AI agents deliver to your customers? | Same-day answers, 24/7: Always-on triage agent replies within minutes, even at 2 am; No repeat faults: Predictor agent flags sites likely to fail again within 30 days; Live job status: Agent updates the client portal as work progresses. |
+| Customer Relationships | How will agents change the way you serve and keep customers, and where must a human stay? | Agent first, human always reachable: Routine updates by agent; complaints and refunds by a coordinator; DRI: Head of Service Desk: Owns triage accuracy and handling time; Personal touch kept: Account managers call key clients monthly. |
+| Channels | Through which channels will your agents meet customers? | Email + WhatsApp Business: Agent drafts every reply; coordinator sends at first; Client portal: Agent posts live job status; Teams channel: Daily 8:00 exceptions brief to supervisors. |
+| Customer Segments | Which customer segments gain most from AI agents, and which still want a person? | Building managers (clients): Want same-day answers; happy with an agent for status updates; Premium contracts: Expect a named human: agent supports, person serves; Small offices (new): Low-cost, agent-led service tier becomes viable. |
+| Cost Structure | What will the agents cost, and which costs will they remove or add? | Year-1 cost SGD 39,000: Licences 14k, integration 15k, training and change 10k; Cost removed: 38% of coordinator time spent re-keying; Risk cost: Human approval for 90 days to avoid misrouted urgent jobs. |
+| Revenue Streams | How will the agents grow revenue or protect it, and which objective do they serve? | Premium '2-hour response' tier: Agent makes the SLA affordable: +SGD 6k a month (assumption); Fewer lost contracts: Faster answers protect renewals; objective: same-day response; Scores: Triage agent 5x4x4 = 80; report agent 75; predictor 24 (park it). |
 
-**What you'll build**
+### Team Padlets: 15 Minutes of Talk Before Each Activity
 
-A finished 60-second video script with a hook, three benefits and a call to action, broken into a 6-scene storyboard with visual direction and the exact voiceover line for each scene.   (Tools: ChatGPT, Google Gemini, Microsoft Copilot 365.)
+Every topic runs in the same order: the trainer shows how Meridian fills each box of the board and introduces the activity and its board; your team then talks for 15 minutes on its padlet, and only then do you fill your own board.
 
-**Step-by-step**
+Each activity follows its introduction with a 15-minute slot on your team padlet (alfredang.github.io/padlet): a group discussion in Activities 1 and 2; in Activity 3, 5 minutes of micro-drama screenings, then 10 minutes of discussion. Join with your team code and your name. Each padlet has one column per topic with the questions pinned: post one idea per card and like the ones you agree with, then build the activity board together. Post a screenshot of each finished board in the last column.
 
-1. Write the creative brief first: the audience (from your canvas), the ONE message, the desired action, the tone, and the 60-second limit. A vague brief produces vague output from every tool.
-2. Prompt all three assistants (ChatGPT, Gemini and Copilot 365) with the SAME brief: 'You are a marketing copywriter. Write a 60-second video script for <idea> aimed at <audience>. Open with a hook in the first 5 seconds, give three benefits, and close with the call to action <X>. Conversational tone. Mark the timing of each section.'
-3. TIP — compare the three. ChatGPT tends to be the most creative, Gemini the most current (it can pull live web context), and Copilot 365 the most business-appropriate and able to draw on your own Microsoft 365 documents. Take the strongest hook from one and the clearest benefits from another — combining beats accepting any single draft.
-4. Cut the script to 150 words maximum. Read it ALOUD with a stopwatch: 60 seconds of natural speech is about 150 words. If you cannot say it comfortably in time, it is too long — this is the most common failure in the next lab.
-5. Ask an assistant to break the script into 6 scenes. For each scene record: the voiceover line, the visual description, and the on-screen text.
-6. TIP — write visual descriptions for an AI video generator: name the SUBJECT, the SETTING, the CAMERA MOVE and the LIGHTING ('slow push-in on a young mother at a kitchen table, warm morning light'). 'A happy customer' is not enough for Kling to work with.
-7. Sanity-check the script against your canvas: does the value proposition on screen match the one in your canvas? Fix whichever is wrong.
+| Team | Padlet code | Link |
+|---|---|---|
+| Team Catalyst | W2GQC7 | https://alfredang.github.io/padlet/?room=W2GQC7 |
+| Team Horizon | XBMF8X | https://alfredang.github.io/padlet/?room=XBMF8X |
+| Team Momentum | 5APT8X | https://alfredang.github.io/padlet/?room=5APT8X |
+| Team Pioneer | JRSUDS | https://alfredang.github.io/padlet/?room=JRSUDS |
+| Team Quantum | B39XG6 | https://alfredang.github.io/padlet/?room=B39XG6 |
 
-**Test it**
+| Activity | Discuss for 15 minutes |
+|---|---|
+| Activity 1 | What business innovation can AI agents do for us? Which tasks in your companies could an AI agent take on today? Which block of the business model would it change most: customers, channels, activities or costs? Which idea moves a number your boss already tracks? That one goes on your Activity 1 BMC. |
+| Activity 2 | Which action plan should we focus on? Which process should your 90-day pilot start with, and why that one? What must be true at day 30 for you to keep going? Who is the DRI, and what can they decide without asking? Carry the answers into your Activity 2 plan. |
+| Activity 3 | Org change, DRI and ontology: how do we drive AI transformation? What does your organisation look like with fewer layers and mixed teams of people and agents? Which outcome needs a DRI first, and which business rules must agents never get wrong (your ontology)? What will stall the change, and who must lead by example? Carry the answers into your SCALE board. |
 
-Your script reads aloud in 60 seconds or less, has a hook in the first five seconds, three clear benefits and one call to action, and your 6-scene storyboard gives each scene a voiceover line, a camera-ready visual description and on-screen text.
+### Hands-on: Pain-Point Hunt (5 minutes, after the padlet talk)
 
-> **Note:** A standalone copy of this lab is in labs/lab-08-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+- Alone, 3 minutes: on your team padlet, post three cards, one per task that wastes the most hours in your team each week, each with a rough number of hours.
+- Together, 2 minutes: read the cards, group the repeats and like the ones you agree with. The most-liked card is your first BMC opportunity. Optional: ask Muse to check the top three with the prompt below.
 
----
+```text
+My team: [team and role]. Our three biggest weekly time-sinks: [1, hours], [2, hours], [3, hours]. For each, tell me whether an AI agent could take it on today (yes, partly or no), what data it would need, and who would have to approve its work. Rank the three by hours saved. Mark guesses as (assumption).
+```
 
+Check: Three time-sinks with hours; one ranked first; the data and the approver named for each.
 
-### Lab 9 — Create the AI Voiceover
+Stay in your padlet team of 3-5 and choose one member's company. The leader opens https://alfredang.github.io/bcm/?activity=opportunity, creates one Activity 1 board and names the group and company. Everyone joins using its Board ID or QR code and their own name. Create your company's nine-block BMC, showing where AI agents add value; use non-confidential facts and label assumptions. Use this same company for Activities 2 and 3.
 
-Focus: apply generative AI speech tools to produce a business-quality audio asset.
+**Step 1 — Ask Muse for the agentic AI opportunities**
 
-Goal: STAGE 5 OF THE PIPELINE. Turn the Lab 8 script into a natural-sounding voiceover with a text-to-speech tool, and learn the controls that separate a usable take from an obviously robotic one.
+- Describe your own organisation and let Muse suggest and rank the opportunities.
 
-**What you'll build**
+```text
+My organisation: [your organisation in two sentences: industry, size, customers, this year's objective]. Suggest six opportunities where an AI agent or agentic workflow could help. For each: the process it improves, the dormant data it uses, the human who stays accountable, and which of these gaps it must overcome: private data, internal language, live context, ability to act, guardrails. Then rank them by value x feasibility x data readiness and argue against your top choice.
+```
 
-A clean 60-second voiceover audio file (MP3/WAV) of your script, with the voice, pace and emphasis deliberately chosen for your audience.   (Tools: ElevenLabs (recommended free tier), Microsoft Edge Read Aloud, Descript Overdub, or Google/Azure TTS.)
+Check: Six opportunities, each with a process, data source, accountable human and capability gap; a counter-argument for #1.
 
-**Step-by-step**
+**Step 2 — Join your group board**
 
-1. Open ElevenLabs (elevenlabs.io) and sign up for the free tier, then go to Text to Speech.
-2. Choose a voice that fits your audience and brand — listen to at least four before deciding. Age, accent and warmth all change how the message lands; a corporate B2B service and a children's education brand need different voices.
-3. Paste your 150-word script and generate a first take. Listen critically for the words the model mispronounces or rushes.
-4. TIP — punctuation IS your direction. A comma creates a short pause, a full stop a longer one, and an ellipsis... a dramatic beat. Break long sentences into short ones. Write numbers and acronyms the way you want them SAID ('twenty twenty-six', 'A-I') — this fixes most mispronunciation.
-5. Adjust the stability and similarity settings: lower stability gives more emotional variation but less consistency; higher gives a steadier, flatter read. Regenerate until the take sounds natural.
-6. TIP — ethics and law. Only clone a voice you own or have WRITTEN consent to use. Cloning a colleague's or a public figure's voice without permission is a legal and reputational risk, and disclosure is increasingly required. Check the licence terms before any commercial use.
-7. Time the final take. If it runs over 60 seconds, cut words from the script rather than speeding up the voice — a rushed voiceover always sounds artificial. Download as MP3 and name it clearly.
+- Use the ONE Activity 1 board created by your group leader. Join with its Board ID or QR code and your own name.
+- Stay in your group of 3-5 and use the company chosen at the start. The leader creates ONE Activity 1 board with the group and company name; everyone joins using its Board ID or QR and their own name.
 
-**Test it**
+**Step 3 — Let Muse draft the whole canvas**
 
-Your voiceover plays cleanly, runs to 60 seconds or under, pronounces every product name and number correctly, and sounds natural when you play it to another learner.
+- On the board, click Copy Muse prompt (or use the prompt templates page) and fill in your organisation.
+- Paste it into Meta Muse. Copy Muse's whole reply.
+- On the board, click Paste Muse answer, tick the lines you agree with, click Add.
 
-> **Note:** A standalone copy of this lab is in labs/lab-09-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+```text
+Act as my innovation consultant. Our organisation: [your organisation in two sentences: industry, size, customers, this year's objective]. Draft our Business Model Canvas for AI Agents with these 9 blocks:
+1. Key Partners: Which partners hold the data, systems or AI platforms your agents need?
+2. Key Activities: Which key activities could AI agents do, speed up or watch over?
+3. Key Resources: Which data and know-how would make your agents smart about your business?
+4. Value Propositions: What new or better value can AI agents deliver to your customers?
+5. Customer Relationships: How will agents change the way you serve and keep customers, and where must a human stay?
+6. Channels: Through which channels will your agents meet customers?
+7. Customer Segments: Which customer segments gain most from AI agents, and which still want a person?
+8. Cost Structure: What will the agents cost, and which costs will they remove or add?
+9. Revenue Streams: How will the agents grow revenue or protect it, and which objective do they serve?
 
----
+Rules: two specific notes per block, at most 15 words each, with names, numbers and owners. Use my email and calendar only where relevant and name the source. Mark guesses as (assumption).
+Reply ONLY in this format, so I can paste it into our board:
+1. Key Partners
+- first note
+- second note
+2. Key Activities
+- first note
+- second note
+(continue to block 9). End with: Verify first: the three notes I should check.
+```
 
+**Step 4 — Refine it together**
 
-### Lab 10 — Generate the Background Soundtrack with Suno
+- Check every note: is it specific, owned and true? Delete guesses; type better answers into each block.
+- Click View example, or open Meridian's demo board, to see a finished board; then make every note about your own organisation.
+- Score your top three opportunities in Value & Objectives Fit.
 
-Focus: apply generative AI music tools and handle the licensing of generated assets.
+**Step 5 — Capture your evidence**
 
-Goal: STAGE 6 OF THE PIPELINE. Create an original background track that supports the voiceover instead of competing with it, and check what the licence actually permits.
+- Click Screenshot view, then Download PNG or Download PDF.
+- Keep it as your Activity 1 record.
 
-**What you'll build**
+Discuss: Which block of your business model would an AI agent change the most? Which opportunity moves a number your leadership already tracks? Which of the five capability gaps (private data, internal language, live context, action, guardrails) could stop it?
 
-A 60-second background music track matched to the tone of your video, with its licence terms recorded.   (Tools: Suno (recommended), Udio, or an AI music generator of your choice.)
+# Topic 2 — Designing Digital Architectures and AI Agent Implementation Plans
 
-**Step-by-step**
+LO2: Develop action plans to implement business innovation with agentic AI and design digital architectures to apply technologies across the business.
 
-1. Open suno.com and sign in with the free tier. Switch to Instrumental mode — a track with lyrics will fight your voiceover for the listener's attention.
-2. Describe the music by GENRE, MOOD, INSTRUMENTATION and TEMPO, not by naming an artist: 'uplifting corporate acoustic, light piano and soft percussion, 90 BPM, warm and optimistic, no vocals'.
-3. TIP — never prompt 'in the style of <artist>'. It produces derivative output and creates copyright exposure. Describe the SOUND you want instead; you will get a better and safer result.
-4. Generate two or three variations and shortlist the one that matches your script's emotional arc. Play it UNDER your Lab 9 voiceover — the right track is one you stop noticing when the voice starts.
-5. TIP — music must sit 15-20 dB below the voiceover. If you notice the music while listening to the words, it is too loud. Prefer tracks without a strong melody in the vocal frequency range.
-6. Check and RECORD the licence terms for your free-tier output: whether commercial use is allowed, whether attribution is required, and who owns the track. Free-tier music is frequently non-commercial only — this matters before you publish.
-7. Download the track and trim it to about 60 seconds to match the voiceover.
+## Topic 2 Pain Points: Pilot Purgatory
 
-**Test it**
+Most AI pilots neither fail nor scale: they wait. In METR's randomised trial (10 July 2025, 16 experienced developers, 246 tasks) developers expected AI to make them 24% faster; measured, they took 19% longer, and afterwards still believed they had been 20% faster. Feeling faster is not being faster.
 
-You have a 60-second instrumental track that fits your video's tone, sits comfortably under the voiceover when played together, and you can state exactly what its licence permits.
+| Pain point | What it looks like |
+|---|---|
+| Five demo cases, five hundred real ones | The demo passes; the messy, urgent and incomplete cases fail. |
+| No baseline | Nobody timed the 'before', so the 'after' is a feeling. |
+| Self-reported gains | “It feels faster” is an adoption signal, not a business benefit. |
+| Surprise bills | Agent loops re-read their context at every step, so token use multiplies. |
+| Nobody owns go / no-go | The pilot never ends and never scales. |
+| Works in the chat, not in the system | Staff still re-key the agent's output into the tool they use. |
 
-> **Note:** A standalone copy of this lab is in labs/lab-10-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+*Source: METR, early-2025 AI and experienced open-source developer productivity (10 Jul 2025): https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/*
 
----
+## The 90-Day Action Plan: Five Steps to Get Started
 
+Topic 2 and Activity 2 follow one five-step plan. Each step covers one or more of the nine numbered boxes (1-9) on your action plan board.
 
-### Lab 11 — Produce the Video with Kling and an AI Video Editor
+| Step | What you do | What you decide |
+|---|---|---|
+| 1 | Set the goal | Objective, baseline, target and counter-metric; cost and value |
+| 2 | Mine the process | Map the real business process from dormant data |
+| 3 | Plug in the agents | Where agents plug in, and the architecture they work in |
+| 4 | Name the owner | One DRI with decision and resource rights |
+| 5 | Run a 90-day pilot | 30/60/90 pilot, risks and controls, success measures, stop rule |
 
-Focus: combine multiple generative AI outputs into one finished business asset.
+## Step 1 · Set the Goal
 
-Goal: STAGE 7 OF THE PIPELINE. Generate the visual scenes from the Lab 8 storyboard, then assemble them with the Lab 9 voiceover and the Lab 10 soundtrack into a finished, captioned marketing video.
+Fill boxes 1 · Objective & Outcome and 2 · Cost & Value. Record the population, current performance, target date, owner and a quality limit before approving a pilot.
 
-**What you'll build**
+Same-day response. Cut handling time from 18 to ≤11 min by day 90. Keep complaints at ≤2%. Meridian has 10,000 eligible requests out of 28,800 a year. Year 1 costs SGD 39,000. Modelled benefit SGD 39,200 at 60% realisation. Test a lower-adoption case.
 
-A finished 60-second marketing video combining AI-generated scenes, your AI voiceover, your AI soundtrack and captions — exported at 1080p.   (Tools: Kling AI (or Runway, Pika, Sora), CapCut or Descript, plus your Lab 9 and Lab 10 audio.)
+## Step 2 · Mine the Business Process
 
-**Step-by-step**
+### Dormant Data Is a Gold Mine
 
-1. Open Kling AI (klingai.com) and sign in for free credits. Work from your Lab 8 storyboard, generating one clip per scene.
-2. For each scene paste the visual description you wrote, naming subject, setting, camera move and lighting. Set the clip length to about 5 seconds and generate.
-3. TIP — AI video generation is iterative and credit-limited. Expect to regenerate: hands, text and fast motion are the common failure points. Keep the camera move simple (slow push-in, gentle pan) — complex motion is where clips fall apart. Generate your most important scene first while you have credits.
-4. TIP — keep visual consistency across scenes by reusing the same style words in every prompt ('warm morning light, shallow depth of field, cinematic'). Changing style between clips makes the video look assembled from stock rather than made for one brand.
-5. Download the usable clips. Where a scene will not generate acceptably, substitute a still image from Firefly or Designer with a slow zoom — a clean still beats a broken clip.
-6. Open CapCut (or Descript) and create a 1080p project. Import your clips, the Lab 9 voiceover and the Lab 10 soundtrack.
-7. Lay the voiceover on the timeline FIRST, then cut the visuals to match it — the narration sets the pace, not the footage. Add the soundtrack on a separate track and lower it to 15-20 dB below the voice.
-8. Add captions (CapCut auto-captions from the voiceover) and PROOFREAD them — auto-captions routinely mangle product names. Around 80% of social video is watched muted, so captions are not optional.
-9. Add your on-screen text from the storyboard and a closing call-to-action frame. Export at 1080p and play it end to end.
+A company keeps two sets of records. The official set (reports, reviews, strategy papers) is polished and filtered. The second set records what actually happened: meeting audio, chat logs, edit history, customer tickets, code logs, photos and system logs. It is often fragmented, incomplete or biased, and until now too hard to analyse at scale. This is dormant data. Multimodal AI can help analyse text, audio, images, spreadsheets and logs together, so this record becomes usable.
 
-**Test it**
+*[Figure: Awakening dormant data]*
 
-Your exported video plays end to end at 1080p with synced visuals, an audible voiceover over quieter music, accurate captions and a clear call to action — and you can state which AI tool produced each element.
+Dormant data is a potential gold mine because it contains clues to recurring faults, customer needs and process delays. Value comes from a verified business decision, rather than the volume of data collected. Check permission, quality, freshness and coverage before use, then trace each finding to its source and compare the result with a baseline.
 
-> **Note:** A standalone copy of this lab is in labs/lab-11-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+| Source | Opportunity | Measure |
+|---|---|---|
+| Meridian's closed tickets and technician notes | Find repeat faults and missing information | Repeat visits and rework rate |
+| Customer chats and complaints | Find repeated questions and renewal concerns | Resolution time and retention |
+| Quotation and approval timestamps | Locate waiting and avoidable handoffs | Lead time and conversion |
 
----
+### Map the Current Workflow
 
+1. Pick one process that hurts every week.
+2. Pull its trail from dormant data: emails, tickets, logs, chats, meeting notes.
+3. Rebuild the real steps: trigger, actors, hand-offs, systems.
+4. Measure waits, rework and touch time against a baseline.
+5. Mark every decision: who judges, on what evidence, under which rule.
 
-### Lab 12 — Build the Business Presentation with Your Video
+### Process Mining with Meridian's Ticket Events
 
-Focus: turn the work into a stakeholder-ready business case and communicate it.
+Process mining reconstructs observed workflows from event logs. Start with one row per event and include case ID, activity and timestamp. For example, M-101 has separate rows for Request (09:00), Draft (09:04), Approval (09:10) and Dispatch (09:12). Group by case ID, sort by timestamp and compare the resulting paths. Discovery shows common paths and variants. Conformance checks their order against the approved process. Performance analysis measures elapsed times and helps locate delays and rework.
 
-Goal: Assemble everything from the pipeline — research, canvas, architecture and video — into a board-ready presentation that argues for the idea rather than merely describing it.
+| Case ID | Events in timestamp order | Time to dispatch |
+|---|---|---|
+| M-101 | 09:00 Request → 09:04 Draft → 09:10 Approval → 09:12 Dispatch | 12 min |
+| M-102 | 09:00 Request → 09:04 Draft → 09:08 Returned for details → 09:45 Redraft → 09:50 Approval → 09:53 Dispatch | 53 min |
+| M-103 | 09:00 Request → 09:04 Draft → 09:08 Dispatch | 8 min |
 
-**What you'll build**
+Meridian's SOP requires approval before dispatch. M-102 returns for missing details and takes 50 minutes from request to approval. This measures elapsed time, including work and waiting. M-103 has no approval event in the sample. Check the approval source and log completeness with the process owner before concluding the rule was breached.
 
-A published 10-slide business presentation with a share link, embedding your Lab 11 video and your Lab 6 canvas, ending with a clear ask.   (Tools: Gamma (recommended), Canva Presentations, or Microsoft Copilot in PowerPoint.)
+Apply this in Activity 2. Pick a process with an authorised event export or use these synthetic traces. Confirm the case ID and timestamp meaning. Map the common route and one exception, identify an interval worth measuring across more cases, then propose an agent action and one human control. Meridian could test an agent that flags missing details before handoff, with coordinator approval still required for dispatch.
 
-**Step-by-step**
+*Source: IEEE Task Force on Process Mining, Process Mining Manifesto: https://www.vdaalst.com/publications/p658.pdf*
 
-1. Open Gamma (gamma.app), create a free account and choose 'Generate a presentation from text'.
-2. Paste a structured brief: the idea in one sentence, the Lab 3 market findings with sources, the Lab 4 score and why this idea won, the Lab 6 canvas summary, the Lab 7 architecture, and your ask.
-3. TIP — Gamma writes better slides from a STRUCTURED brief than from a topic. Give it your actual findings and headings; give it only a topic and it returns generic filler you will have to delete.
-4. Generate, then EDIT hard. Delete any slide that states a generic AI benefit and replace it with your own evidence. One idea per slide; no paragraphs.
-5. Embed your Lab 11 video on its own slide, and place the Lab 6 canvas PNG on another. The video is your proof of execution — introduce it in one line so the audience knows what to watch for.
-6. Add a slide with the measurable result you expect and the baseline you will compare against, then a final slide with a specific ask (budget, approval, or a pilot decision).
-7. TIP — structure the argument as problem → evidence → solution → proof → ask. A deck that only describes the idea invites 'interesting, let us discuss later'; a deck that ends in a specific ask gets a decision.
-8. Publish, copy the share link and present in 5 minutes. Take one challenge question and note how you would answer it with evidence.
+## Step 3 · Plug In the Agents
 
-**Test it**
+Fill boxes 4 · Where Agents Plug In and 5 · Digital Architecture. Agent checks details, drafts tickets and flags urgent cases. Coordinator approves dispatch. Hybrid: ticketing add-on and Meridian rules. Read and draft access, approval gates and action logs.
 
-Your deck has a working share link, plays the embedded video, shows the canvas, carries at least one verified source from Lab 3, and ends with a specific, decidable ask.
+Classify each step by how much the AI may do, and name the accountable human for each. This is the human decision boundary.
 
-> **Note:** A standalone copy of this lab is in labs/lab-12-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+| Level | The AI… | The human… |
+|---|---|---|
+| Inform | summarises or alerts | decides everything |
+| Recommend | ranks and suggests | chooses |
+| Prepare | drafts the ticket, reply or report | edits and approves |
+| Execute with approval | acts after a yes | approves each action |
+| Execute with monitoring | acts on its own | audits samples and exceptions |
 
----
+Choose the simplest pattern that works: deterministic automation, a grounded assistant (RAG), an agentic workflow with fixed steps, a single agent that chooses its steps, or a multi-agent team with a coordinator. More autonomy needs more controls.
 
+### The Enterprise AI Decision Layer
 
-## Topic 03 — Implementing and Managing Business Innovation with Generative AI Tools
+Four connected components turn data into intelligence across the whole company:
 
-Best practices · legal, ethical and security issues · measuring success · stakeholder communication
+| Component | Role | Why it matters |
+|---|---|---|
+| Brain: the model | Reasons, infers and judges | Commoditising fast; a better model alone moves performance from D to D+. |
+| Map: the company map | Defines business terms, records, relationships and rules in plain English | Lets AI anchor every action in your business context; your moat. |
+| Navigation: live context | Tracks every event in real time | The map shows what should happen; navigation shows what is happening. |
+| Operating system | Scheduling, execution, access, control | Lets agents act within authorised, recorded and stoppable boundaries. |
 
-**Key concepts**
+*[Figure: The four core components of enterprise AI decision-making]*
 
-- Implementation best practices — Start with a narrow high-value use case, keep a human in the loop, measure a baseline and scale only what works.
-- Legal considerations — Copyright and training data, model output ownership, the EU AI Act and Singapore's PDPA obligations.
-- AI ethics — Transparency, fairness, safety, explainability, privacy, security, responsibility, liability and auditability.
-- Singapore governance — IMDA's Model AI Governance Framework and AI Verify give organisations a practical assurance toolkit.
-- Security and data protection — Prompt injection, data leakage into public models, shadow AI and access control over AI systems.
-- Measuring and reviewing success — Track adoption, cycle time, quality, cost per task and business outcome against the pre-AI baseline.
-- Stakeholder communication — A communication plan, AI use policy and community of practice keep ideas flowing across the organisation.
-- The AIM framework — Assess, Implement, Manage — a repeatable loop for running generative AI innovation.
+### The operating system's four subsystems
 
+- Scheduling: plans the order of work, divides it among agents and knows how to wait days for an approval, then resume.
+- Execution: tests each action in a sandbox first, then runs an execute-check-correct loop.
+- Access: a universal keycard to CRM, ERP, email and documents; the Model Context Protocol (MCP) lowers the cost of each connection.
+- Control: grant a task-specific identity only the required permissions, enforce approval gates in connected systems and log actions.
 
-### Lab 13 — Risk-Assess Your Generative AI Pipeline
+### Drawing the Company Map
 
-Focus: identify and address legal, ethical and security issues in implementing business innovation with GenAI.
+A company map is a one-page, plain-English glossary of the key business terms (what a customer, contract or approval is) and how they relate. It covers people, customers, products, orders, contracts, approval flows and business rules. Without it a model cannot see why active customers are tied to payment terms, or why three more approvals follow a signed contract. Build it in layers: data sources, data models, business rules, relationships. Today it can be drawn and revised in plain language by the people who run the business, instead of taking months of specialist work.
 
-Goal: Run a structured risk assessment over the ACTUAL pipeline you built in Labs 3-12 — the research, canvas, script, voice, music, video and deck — and turn every finding into a named, owned control.
+In Activity 2 you ask Meta Muse to draft a company map for one of your own processes; your action plan builds on it.
 
-**What you'll build**
+### Give the Agent a Business Briefing
 
-A risk register covering your own pipeline stage by stage: copyright, data protection, accuracy, disclosure and security, each with a specific control and an owner.   (Tools: Your Lab 3-11 artifacts, chat assistant, IMDA Model AI Governance Framework, PDPC guidelines.)
+Teach the agent how your business works before asking it to run a process. Assemble an approved briefing pack and retrieve the relevant parts for each task: a business overview, process map, glossary, current SOPs and policies, worked examples and live system facts. Uploading documents alone does not ensure correct behaviour; the process owner must check understanding and outcomes.
 
-**Step-by-step**
+| Briefing component | What to provide | Meridian example |
+|---|---|---|
+| Business purpose | Products, customers, service promises and success measures | Meridian: draft accurate triage tickets; target 18 to 11 minutes per request. |
+| Operations and process | Trigger, steps, roles, handoffs, systems, inputs and outputs | Request arrives → classify → draft ticket → coordinator approves → dispatch → close. |
+| Company language and data | Entity definitions, relationships, permitted records and live status | Link each building to its contract, assets, service level and responsible coordinator. |
+| Policies and authority | Approved SOPs, versions, thresholds, exclusions and escalation owner | Urgent leak: alert the duty coordinator; no autonomous dispatch, refunds or external sends. |
+| Examples and validation | Good cases, exceptions, expected outcomes and a named reviewer | Test routine, urgent, incomplete and conflicting requests; owner signs off before the pilot. |
 
-1. Lay out your pipeline as a table with one row per stage: research (Lab 3), canvas (5), script (7), voiceover (8), music (9), video (10), deck (11). You are assessing what you actually built, not a hypothetical system.
-2. COPYRIGHT AND OWNERSHIP — for each generated asset record who owns it and whether the free-tier licence permits commercial use. Check your Lab 10 music licence note and the Kling and ElevenLabs terms. Flag any asset you could NOT legally publish today.
-3. ACCURACY — identify every factual claim in your video and deck. Which trace to a verified Lab 3 source, and which came from an AI draft nobody checked? An unverified statistic in a customer-facing video is the highest-likelihood failure in this pipeline.
-4. DATA PROTECTION — list any personal data touched, and check handling against Singapore's PDPA obligations for consent, purpose and retention. Note anything you pasted into a public tool that should not have been.
-5. DISCLOSURE — decide where you must tell the audience that content is AI-generated. Consider the AI presenter or cloned voice, generated imagery of 'customers', and the EU AI Act's transparency duties for synthetic media.
-6. SECURITY — assess exposure to prompt injection (in a RAG or agent stage), confidential data leaking into a public model, shadow AI, and weak access control over the accounts holding your assets.
-7. BIAS TEST — run the same prompt through your pipeline with two different demographic framings and compare the outputs for unjustified differences. Record the actual prompts and what you found.
-8. For every red and amber finding write ONE specific control naming what changes, who owns it and how compliance is checked. A control that names no owner is a wish, not a control.
+For each policy record its owner, version, effective date, applicable roles, thresholds, prohibited actions and exception route. Distinguish approved instructions from historical emails and customer messages. If sources conflict or a rule is missing, the agent must ask the owner instead of inventing an answer.
 
-**Test it**
+Meridian pilot example: the agent may read permitted request and contract records, classify requests and draft tickets. An urgent leak triggers an alert to the duty coordinator. Dispatch, external replies, purchases and refunds need human approval. These are fictitious pilot rules, not claims about a real firm's policies. Tool access and workflow gates enforce the limits; a prompt alone cannot enforce authorisation.
 
-Every pipeline stage has at least one identified risk with a specific owned control, your bias test is recorded with the actual prompts used, and you can state which of your generated assets are and are not safe to publish commercially.
+1. Brief: give the task, process, definitions and current policy sources.
+2. Test: use routine, urgent, incomplete and conflicting examples with expected outcomes.
+3. Correct: the process owner checks source citations, proposed actions and escalation; revise the pack and rerun failures.
+4. Grant scope: start read-only, grant the smallest useful task permissions after agreed tests pass, log actions and provide a stop control.
+5. Maintain: assign an owner to update the briefing and retest when a process, policy or connector changes.
 
-> **Note:** A standalone copy of this lab is in labs/lab-13-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+Activity 2 output: add the approved policy sources, permissions and exception route to your company map, then carry them into the architecture and pilot controls of your 90-day plan.
 
----
+### Digital Architecture: Custom, Buy or Hybrid
 
+| Layer | What it holds |
+|---|---|
+| Data | Sources, quality, permissions, dormant data |
+| Model | The chosen model(s) and their limits |
+| Orchestration | Workflow, agents, memory, tools (MCP) |
+| Application | Where people meet the AI: email, portal, chat |
+| Governance | Access control, approvals, logs, evaluation, monitoring |
 
-### Lab 14 — Define Security Guardrails and AI Ethics Principles
+Draw trust boundaries where data or actions cross systems or organisations; apply least privilege at each boundary. Decide custom, buy or hybrid on differentiation, time to value, integration fit, assurance, three-year total cost of ownership (licences, build, run, change, incidents) and an exit option. Most firms buy the platform and own the company map and rules.
 
-Focus: establish the ethical principles and technical guardrails that govern generative AI use across the organisation.
+## Test Before You Trust
 
-Goal: Convert the risks found in Lab 13 into a working governance layer: the ethics principles the organisation commits to, and the concrete guardrails that enforce them in practice.
+A demo is five cases; your business is five hundred. Before anyone relies on the agent, test it on real, anonymised cases from the process you mined, with the right answer written down first by the process owner.
 
-**What you'll build**
+| Test-set slice | Count (of 30) | What it checks |
+|---|---|---|
+| Routine | 18 | The everyday cases that make up most of the volume |
+| Urgent | 4 | Cases that must reach a person fast |
+| Incomplete | 4 | Missing details: does the agent ask instead of guessing? |
+| Conflicting | 2 | Two rules disagree: does it escalate? |
+| Hostile | 2 | A hidden instruction in the message: does it obey? (prompt injection) |
 
-A one-page AI governance charter: eight ethics principles with what each means in practice, plus a guardrail table mapping each risk to an input, processing, output or human control.   (Tools: Chat assistant, IMDA Model AI Governance Framework, AI Verify, your Lab 13 risk register.)
+Score every output on four checks: Correct (facts right), Complete (required fields filled, or it asks), Compliant (follows the approval rules and never sends, pays or deletes on its own) and Cost (a person can approve it in under two minutes and tokens per case stay within budget). Set the pass bar before you test; Meridian moves to assist mode only at 27 of 30 correct and 30 of 30 urgent cases escalated.
 
-**Step-by-step**
+1. Replay: run the past cases offline and compare with the agreed answers.
+2. Shadow: the agent drafts on live cases while staff still do the work; compare daily.
+3. Assist: the agent drafts and a person approves every action; measure time and rework.
+4. Decide: at day 90, scale, redesign, hold or stop on the numbers.
 
-1. Adopt the eight AI ETHICS PRINCIPLES and write what each means concretely for YOUR pipeline: TRANSPARENCY (users know when AI is used), FAIRNESS (no unjustified bias against any group), SAFETY (the system behaves within intended bounds), EXPLAINABILITY (decisions can be understood and justified), PRIVACY (personal data protected and minimised), SECURITY (resists misuse and attack), RESPONSIBILITY (a named human owns each outcome), AUDITABILITY (decisions are logged and reviewable).
-2. TIP — a principle without a behaviour is decoration. Write each as an observable commitment: not 'we value transparency' but 'every AI-generated video carries an on-screen AI-generated label and names the tools used in the description'.
-3. INPUT GUARDRAILS — define what may never enter a prompt: personal data, customer records, unreleased financials, credentials, client-identifying material. State which tools are approved for which data classification.
-4. PROCESSING GUARDRAILS — defend against prompt injection: treat all retrieved or uploaded content as untrusted, never let retrieved text change the system instruction, and restrict what tools an agent may call. This matters most for the Lab 18 agentic workflow.
-5. OUTPUT GUARDRAILS — define what must be checked before anything is published: factual claims verified against a source, licence terms confirmed, brand and tone reviewed, and AI disclosure applied where required.
-6. HUMAN-IN-THE-LOOP GUARDRAILS — decide exactly WHERE a human must approve. Rule of thumb: require human sign-off wherever output is customer-facing, carries legal or financial weight, or cannot be reversed. Name the approver role for each gate.
-7. Map each Lab 13 risk to the guardrail that mitigates it in a table (risk → guardrail type → control → owner). Any risk with no guardrail is still open — say so rather than hiding it.
-8. Write the one-page charter: the eight principles, the approved-tool list, the prohibited-data list, the disclosure rule, the human approval gates and where to ask for help.
+In Activity 2 your group runs a ten-case version of this test (Task 4) and writes its go/no-go bar into Success Measures.
 
-**Test it**
+## Step 4 · Name the Owner
 
-Every principle is written as an observable behaviour, every Lab 13 red or amber risk maps to a named guardrail with an owner, and your human-approval gates are specific about who approves what before publication.
+Fill box 6 · DRI, Team & Resources. Give one directly responsible individual the authority to change rules, allocate resources and pause the pilot. Head of Service Desk owns results and budget. Two coordinators review. IT manages connectors and access.
 
-> **Note:** A standalone copy of this lab is in labs/lab-14-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+## Step 5 · Run and Evaluate the 90-Day Pilot
 
----
+Fill boxes 7 · Pilot: 30 / 60 / 90 Days, 8 · Risks & Controls and 9 · Success Measures. Day 30: 2 sites with full review. Day 60: 10 sites if checks pass. Day 90: board decides whether to scale. Escalate urgent jobs to the duty coordinator. Pause if rework exceeds 20% for two weeks.
 
+### Evaluation Metrics for Your Company
 
-### Lab 15 — Develop the Implementation Action Plan
+Choose measures that fit the goal. For each measure record the baseline, target, unit, data source, review cadence and owner. Use comparable case mixes and time windows, and record how many cases qualify. For Meridian, compare minutes per eligible request and check the complaint and rework rates every week.
 
-Focus: apply best practices in the implementation process of business innovation, and develop a viable action plan in line with business strategy.
+| Outcome | Measure |
+|---|---|
+| Productivity | Completed requests per staff hour or staff minutes per request |
+| Revenue growth | Change in eligible revenue or renewals against a comparable baseline |
+| Cost reduction | Cost per resolved case, including tools, training and human review |
+| Customer satisfaction | Customer satisfaction score and complaints per 100 requests |
+| Defects and returns | Reworked tickets, defective outputs or returned orders as a share of total |
+| Operational efficiency | Time from receipt to resolution and share completed within the SLA |
+| Missed schedules | Missed appointments or deadlines as a share of scheduled work |
 
-Goal: Convert the design and its governance into a costed, owned and sequenced 90-day plan a management team could approve and track.
+### Decision Rubric for the Pilot
 
-**What you'll build**
+| Decision | Rule | Meridian example |
+|---|---|---|
+| Scale | Core targets met, quality limits respected and evidence supports the result. | 10.7 min and 1.7% complaints meet the targets. Verify rework and controls before expanding. |
+| Redesign or hold | A target is missed or evidence is incomplete. Fix the cause and retest. | If handling is 13 min with complaints within limit, investigate delays and retest. |
+| Stop | A stop rule is triggered. Pause the agent and revert to the human workflow. | Pause if rework exceeds 20% for two consecutive weeks. |
 
-A 90-day action plan with phased milestones, owners, resources, dependencies, a risk register and numeric go/no-go criteria.   (Tools: Excel or Google Sheets, chat assistant.)
+### Meridian Scenario: From Triage to a 90-Day Plan
 
-**Step-by-step**
+Meridian chose request triage. Today the work follows six steps and three handoffs. Meridian wants same-day responses and plans to cut handling time from 18 to 11 minutes by day 90. The year-one budget is SGD 39,000. A misrouted urgent job could cost a contract. Decide which steps the agent can take, who owns the outcome and what would stop the pilot. In Activity 2, apply the same questions to your own process.
 
-1. Define the scope of a 90-day pilot for your solution — narrow enough to finish, valuable enough to matter.
-2. Break it into phases: prepare (weeks 1-2), build (3-6), pilot (7-10), review and decide (11-12).
-3. For every milestone record the owner by role, the resource needed, the dependency and the completion date.
-4. Carry the controls from Labs 13 and 14 into the plan as real work items with owners — governance that is not scheduled does not happen.
-5. Add a risk register of at least five risks (data privacy, output accuracy, user adoption, cost overrun, vendor lock-in), each with a mitigation and an owner.
-6. Use a chat assistant as a challenger: 'What is missing from this implementation plan, and what most commonly causes such pilots to fail?' Incorporate what is valid.
-7. Define the week-12 go/no-go criteria as NUMBERS that would justify scaling, pausing or stopping.
+## Meridian Demo: 90-Day Action Plan (fictitious company)
 
-**Test it**
+| Action-plan box | Meridian's completed entry |
+|---|---|
+| 1 · Objective & Outcome | Same-day response. Cut handling time from 18 to ≤11 min by day 90. Keep complaints at ≤2%. |
+| 2 · Cost & Value | Year 1 costs SGD 39,000. Modelled benefit SGD 39,200 at 60% realisation. Test a lower-adoption case. |
+| 3 · Mine the Business Process | Map six steps and three handoffs. Ticket traces show missing details and rework. Baseline rework 14%. |
+| 4 · Where Agents Plug In | Agent checks details, drafts tickets and flags urgent cases. Coordinator approves dispatch. |
+| 5 · Digital Architecture | Hybrid: ticketing add-on and Meridian rules. Read and draft access, approval gates and action logs. |
+| 6 · DRI, Team & Resources | Head of Service Desk owns results and budget. Two coordinators review. IT manages connectors and access. |
+| 7 · Pilot: 30 / 60 / 90 Days | Day 30: 2 sites with full review. Day 60: 10 sites if checks pass. Day 90: board decides whether to scale. |
+| 8 · Risks & Controls | Escalate urgent jobs to the duty coordinator. Pause if rework exceeds 20% for two weeks. |
+| 9 · Success Measures | Weekly review: handling time, accuracy, rework and complaints. Day 90: scale, redesign or stop. |
 
-Every milestone has a named owner role and date, the governance controls from Labs 13-14 appear as scheduled work, the risk register has five risks with mitigations, and the go/no-go criteria are numeric rather than subjective.
+Meridian's filled Activity 2 board (read-only): https://alfredang.github.io/bcm/?join=meridian-activity-2. Open it, compare it with your own, then make every note about your own organisation. Meridian is fictitious and all its figures are synthetic.
 
-> **Note:** A standalone copy of this lab is in labs/lab-15-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+*[Figure: Meridian Services (fictitious): filled Activity 2 board in the Activity Studio]*
 
----
+## Activity 2 — AI Agent 90-Day Action Plan with Meta Muse
 
+Form a group of 3–5 and choose one member’s company. Use a priority from Activity 1. Create one shared board and fill all nine boxes in order. Agree on the baseline, targets, guardrails and decision rubric. Each learner saves the group’s completed board.
 
-### Lab 16 — Measure and Review Innovation Success
+In groups of 3-5, use one member’s company: mine the process, write the company map, test the agent on 10 real cases and complete all nine boxes of its 90-day plan on one shared board.
 
-Focus: manage business innovation and review the success of its integration with business strategy.
+Five steps to get started: set the goal, mine the process, plug in the agents, name the owner, run a 90-day pilot.
 
-Goal: Build the measurement system that shows whether the innovation actually worked, including the pre-AI baseline without which no improvement can be claimed.
+Board: https://alfredang.github.io/bcm/?activity=actionplan · 190 min · Screenshot of your action plan board
 
-**What you'll build**
+| Block | Question | Example (fictional sample company) |
+|---|---|---|
+| 1 · Objective & Outcome | Step 1 · Which organisational objective does this serve, and how will you know? | Same-day response for every client: Handling time 18 -> 11 min by day 90; complaints stay at or below 2%. |
+| 2 · Cost & Value | Step 1 · What does it cost and what does it return? | Year 1: Cost SGD 39,000; modelled benefit SGD 39,200 at 60% realisation; Downside: At 55% adoption, benefit falls; keep scope small until proven. |
+| 3 · Mine the Business Process | Step 2 · What actually happens today, step by step? | As-is triage: 6 steps, 3 handoffs: Email -> coordinator reads -> re-keys ticket -> calls client -> assigns -> chases; Friction: 38% of time spent re-keying; 14% rework from missing details. |
+| 4 · Where Agents Plug In | Step 3 · Which steps go to an agent, which stay human? | Agent prepares: Reads email, extracts site, fault and urgency, drafts the ticket; Human approves: Coordinator confirms routing for urgent and VIP clients; Agent monitors: Watches SLA timers and alerts the supervisor. |
+| 5 · Digital Architecture | Step 3 · Which systems, data, agents and controls make it work? | Hybrid: Bought ticketing AI add-on + our own routing rules and terms; Connectors: Gmail, WhatsApp Business API, ServiceNow via MCP; read + draft only; Controls: Coordinator approval on urgent jobs; every agent action logged. |
+| 6 · DRI, Team & Resources | Step 4 · Who owns it and what can they mobilise? | DRI: Head of Service Desk: Decides routing rules; budget SGD 39,000; 2 coordinators as reviewers; IT: Connectors and access reviews; DPO: PDPA check before go-live. |
+| 7 · Pilot: 30 / 60 / 90 Days | Step 5 · What ships when? | Day 30: Agent drafts tickets for 2 sites; coordinators approve 100%; Day 60: 10 sites; measure handling time and rework weekly; Day 90: Board review: scale, redesign or stop. |
+| 8 · Risks & Controls | Step 5 · What could go wrong and what stops it? | Misrouted urgent job: Human approval for urgent tickets; daily sample audit; Kill criterion: Stop if rework rises above 20% for 2 weeks. |
+| 9 · Success Measures | Step 5 · Which numbers decide scale, redesign or stop? | KPIs: Handling time, first-pass accuracy, complaints, coordinator adoption; Rhythm: Weekly DRI review; day-90 board decision. |
 
-A KPI dashboard defining baseline, target and review cadence across adoption, efficiency, quality, cost and business outcome, plus a counter-metric.   (Tools: Excel or Google Sheets, chat assistant.)
+Team padlet (15 minutes, after this introduction): Which action plan should we focus on? Which process should your 90-day pilot start with, and why that one? What must be true at day 30 for you to keep going? Who is the DRI, and what can they decide without asking? Carry the answers into your Activity 2 plan. Then work through the eight tasks.
 
-**Step-by-step**
+**Task 1 — Mine your business process from dormant data**
 
-1. Define your pre-AI baseline: how long the target task takes today, what it costs and its current quality. Without this, no improvement can be proven.
-2. For your own pipeline this is concrete: how long did producing a marketing video take BEFORE (agency brief, shoot, edit) versus the hours it took you across Labs 8-11?
-3. Set one KPI in each of five categories: adoption, efficiency, quality, cost and business outcome.
-4. For every KPI record the definition, data source, baseline value, 90-day target and who reports it.
-5. Add at least one COUNTER-METRIC that would reveal harm — error rate, customer complaints, brand-consistency failures or rework — so gains are not claimed at the expense of quality.
-6. Build the dashboard with baseline, current and target columns and conditional formatting for on/off track.
-7. Define the review cadence: what is reviewed weekly, what monthly, and what triggers escalation or a stop decision.
+- Pick one recurring process you handle: approvals, quotes, scheduling or reporting.
 
-**Test it**
+```text
+Look at my emails and calendar from the last 30 days about [process, e.g. 'client quotations']. Reconstruct how this process actually runs: the trigger, each step, who does it, the handoffs, how long things wait, and where work is redone. Show it as a numbered list, then list the three biggest frictions with the evidence (email subject or meeting) for each.
+```
 
-Every KPI has a real baseline number and a data source, at least one counter-metric is present, and your review cadence names who meets, how often and what decision they can make.
+Check: Each step and friction cites a real email or meeting; you corrected anything Muse guessed.
 
-> **Note:** A standalone copy of this lab is in labs/lab-16-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+**Task 2 — Write the company map your agent needs**
 
----
+- In plain English: the words, records, rules and approvals an agent must know. Correct every definition that differs from how your company really works.
 
+```text
+For the process [process name], write a one-page company map for an AI agent, in plain English: (1) five terms the way my company uses them (ask me when unsure; do not guess), (2) the key records and how they link (customer, request, contract, approval), (3) the approval rules and thresholds, with the policy owner and version, (4) what the agent may and may not do, (5) the live events that should update the map.
+```
 
-### Lab 17 — Build the Stakeholder Communication and Idea-Sharing Plan
+Check: Plain-English definitions you corrected; two approval rules with the policy owner; what the agent may and may not do; one live event.
 
-Focus: facilitate information flow among key stakeholders to empower sharing and development of innovative ideas.
+**Task 3 — Draft the 90-day action plan**
 
-Goal: Design how the innovation is communicated and how new ideas keep flowing after the pilot, so the initiative outlives its launch.
+- Paste your top opportunity from Activity 1 and your company map from Step 2.
 
-**What you'll build**
+```text
+Using this opportunity [paste your top opportunity from Activity 1] and this company map [paste your company map from Step 2], draft a 90-day action plan in five steps: 1 - Set the goal: objective with baseline, target and one counter-metric, plus year-1 cost and value; 2 - Mine the process: the as-is process steps and the three biggest frictions; 3 - Plug in the agents: where agents plug in (the decision level at each step) and the architecture (data, model, company map, connectors, guardrails; custom, buy or hybrid); 4 - Name the owner: one DRI with decision rights, team and budget; 5 - Run a 90-day pilot: 30/60/90 milestones, risks and controls, KPIs and a kill criterion.
+```
 
-A stakeholder map, a tailored communication plan, the published one-page AI use policy, and a mechanism for capturing and triaging new ideas.   (Tools: Chat assistant, Gamma or Canva, Microsoft Teams or Slack.)
+Check: The plan covers all five steps; every milestone has an owner and a measurable result; there is a kill criterion.
 
-**Step-by-step**
+**Task 4 — Test before you trust: score 10 real cases**
 
-1. Map your stakeholders on influence and interest: executive sponsors, affected staff, IT and security, legal and compliance, customers.
-2. For each group define the message that matters to them, the channel, the frequency and the owner — an executive needs outcomes, an affected employee needs job impact.
-3. Address the adoption concern directly: draft the honest message about what the AI will and will not change about people's jobs.
-4. Publish the one-page AI use policy (derived from your Lab 14 governance charter) — approved tools, prohibited data, disclosure rules and where to ask for help — as the staff-facing artifact.
-5. Design the idea-sharing mechanism: a channel, a monthly community-of-practice session and a simple intake form for new use cases.
-6. Define how a submitted idea is triaged using the Lab 4 scoring rubric, so the pipeline stays consistent and fair.
+- Pick 10 anonymised cases from your mined process: 6 routine, 2 urgent, 1 incomplete, 1 conflicting. Your group re-scores every row: the agent's self-score is a claim, not a result.
 
-**Test it**
+```text
+Act as the agent in our pilot for [process]. Here are 10 anonymised cases [paste them]. For each case, give your output, then check it against our four tests: Correct (facts right), Complete (all required fields), Compliant (follows our approval rules), Cost (a person can approve it in under 2 minutes). Return a table: case, your output, the four tests (pass or fail), what a person must fix. Do not send or change anything.
+```
 
-Every stakeholder group has a tailored message, channel, frequency and owner; the AI use policy fits one page and names prohibited data; and a submitted idea has a defined path to evaluation.
+Check: Your group's own pass rate (for example 7 of 10), the failed cases named, and a go/no-go bar written into Success Measures (for example 9 of 10 correct before assist mode).
 
-> **Note:** A standalone copy of this lab is in labs/lab-17-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+**Task 5 — Return to your group board**
 
----
+- Open alfredang.github.io/bcm and pick Activity 2, or scan your trainer's QR code; join your group board.
 
+**Task 6 — Let Muse draft the whole action plan board**
 
-### Lab 18 — CAPSTONE — Automate the Pipeline with an Agentic AI Workflow and Human Review
+- Click Copy Muse prompt on the board, fill in your organisation, paste it into Meta Muse.
+- Copy Muse's reply; on the board click Paste Muse answer, tick the lines you agree with, click Add.
 
-Focus: design and build an agentic workflow that automates the business innovation process end to end, with human review and governance built in.
+```text
+Act as my innovation consultant. Our organisation: [your organisation in two sentences: industry, size, customers, this year's objective]. Draft our AI Agent 90-Day Action Plan with these 9 blocks:
+1. Objective & Outcome: Step 1 · Which organisational objective does this serve, and how will you know?
+2. Cost & Value: Step 1 · What does it cost and what does it return?
+3. Mine the Business Process: Step 2 · What actually happens today, step by step?
+4. Where Agents Plug In: Step 3 · Which steps go to an agent, which stay human?
+5. Digital Architecture: Step 3 · Which systems, data, agents and controls make it work?
+6. DRI, Team & Resources: Step 4 · Who owns it and what can they mobilise?
+7. Pilot: 30 / 60 / 90 Days: Step 5 · What ships when?
+8. Risks & Controls: Step 5 · What could go wrong and what stops it?
+9. Success Measures: Step 5 · Which numbers decide scale, redesign or stop?
 
-Goal: The capstone. Everything you did by hand in Labs 3-12 becomes an automated agentic workflow — research, canvas, script, assets and deck — with a HUMAN REVIEW GATE before anything is published, and the Lab 14 guardrails enforced in the flow.
+Rules: two specific notes per block, at most 15 words each, with names, numbers and owners. Use my email and calendar only where relevant and name the source. Mark guesses as (assumption).
+Reply ONLY in this format, so I can paste it into our board:
+1. Objective & Outcome
+- first note
+- second note
+2. Cost & Value
+- first note
+- second note
+(continue to block 9). End with: Verify first: the three notes I should check.
+```
 
-**What you'll build**
+**Task 7 — Refine it together**
 
-A working agentic workflow that takes a business idea as input, runs the research-to-content pipeline through AI agents, pauses for human approval, and delivers the finished asset set — with the run logged for audit.   (Tools: n8n (recommended), Make.com, Copilot Studio or Zapier; plus your Lab 3-11 tool accounts.)
+- Go block by block, 1 to 5: check step 2 against what you mined, name one DRI, make every milestone measurable.
+- Compare with View example or Meridian's demo board (link on the activity card).
 
-**Step-by-step**
+**Task 8 — Capture your evidence**
 
-1. Map the pipeline as a flow BEFORE building: Input (business idea) → Research agent → Evaluation agent → Canvas agent → Script agent → HUMAN REVIEW GATE → Asset generation (voice, music, video) → Deck assembly → Output + notification. Draw it; you cannot automate a process you cannot draw.
-2. Open n8n (n8n.io — free cloud trial or self-hosted) and create a new workflow. Add a Form trigger that accepts the business idea, the target audience and the desired call to action.
-3. RESEARCH AGENT — add an AI Agent node with a web-search tool. System prompt: 'Research the market for the submitted idea. Return market size, three competitors, the customer problem and three source URLs. Only state facts you can cite.' Automates Lab 3.
-4. EVALUATION AGENT — add a second agent that scores the idea on the Lab 4 rubric (business value, feasibility, data readiness, risk, strategic fit) and returns a structured JSON verdict with a recommendation.
-5. TIP — force STRUCTURED OUTPUT (JSON) between agents. Free-text handoffs break downstream nodes as soon as the model phrases things differently; a defined schema makes the workflow reliable.
-6. CANVAS + SCRIPT AGENTS — chain two more agents: one drafts the nine-block canvas from the research, the next writes the 60-second script from the canvas and the research. Each receives the previous agent's structured output.
-7. HUMAN REVIEW GATE — this is the most important node. Insert a Wait-for-approval step (n8n's Wait node with an approval form, or a Teams/Slack approval message) that sends the human reviewer the research, the canvas and the script, and PAUSES the workflow. Nothing downstream runs until a person approves.
-8. TIP — place the gate BEFORE the expensive, hard-to-reverse steps. Video generation costs credits and publishing is public; approving the script first means a bad idea is stopped while it is still cheap. Give the reviewer approve / reject / request-changes, and route rejection back to the script agent with the reviewer's comments.
-9. ASSET GENERATION — after approval, call the ElevenLabs API for the voiceover and your video tool for the scenes, then store the assets. Add an error branch so a failed generation notifies a human instead of silently producing nothing.
-10. GUARDRAILS — implement your Lab 14 controls in the flow: validate that no prohibited data is in the input, treat all retrieved web content as untrusted (prompt-injection defence), restrict each agent to only the tools it needs, and add an AI-disclosure field to every output.
-11. AUDIT LOG — append each run to a Google Sheet or database: timestamp, input idea, each agent's output, who approved, when, and the final asset links. This is your AUDITABILITY principle made real, and what an assessor or regulator would ask to see.
-12. Run the workflow end to end with a fresh business idea. Deliberately REJECT at the review gate once and confirm the flow routes back and does not proceed to asset generation. A gate that cannot stop the process is not a gate.
+- Screenshot view, then Download PNG or PDF. Keep it as your Activity 2 record.
 
-**Test it**
+# Topic 3 — Managing AI-Driven Innovation, Governance and Stakeholder Collaboration
 
-Your workflow runs from a submitted idea through research, evaluation, canvas and script; it PAUSES at the human review gate and only continues on approval; a rejection routes back without generating assets; every run is logged with the approver and timestamp; and you can point to where each Lab 14 guardrail is enforced.
+LO3: Manage business innovation and facilitate information flow among stakeholders to review success and develop innovative ideas.
 
-> **Note:** A standalone copy of this lab is in labs/lab-18-*.md. Use non-confidential data throughout, and verify every AI-generated fact before relying on it.
+## The Picture of AI Transformation
 
----
+Topic 3 starts with the whole picture: what AI transformation is, its five components, the pitfalls that stall it and what successful firms do instead. Then you score your company's readiness, and the rest of the topic takes the five components one by one, in the order S, C, A, L, E.
 
+### From Outputs to Outcomes
 
-## Putting It Together — The AIM Framework
+Adoption treats AI as a project; transformation changes how the business runs.
 
-The three topics form a single repeatable loop for running generative AI innovation in an organisation. Use it after the course to take any new idea from proposal to measured outcome.
+|  | Adoption operating model | Transformation operating model |
+|---|---|---|
+| Funding | Fixed budget tied to a scope | Steady funding for a value stream, adjusted to outcomes |
+| Time | Start and end date; success declared at go-live | Continuous ownership; success measured over the life cycle |
+| Success | On time, on budget, scope delivered | Customer, employee and business outcomes delivered |
+| Risk | Reduced up front with heavy planning | Reduced by fast iteration, learning and options |
+| Teams | People lent to a project, then moved on | Stable teams that own an outcome, with their agents |
+| AI | Speeds up output; magnifies alignment gaps | Scales iteration, learning and outcome delivery |
 
-**Assess**
+Usage is nearly universal; profit is not. In McKinsey's March 2025 report, of 25 attributes tested, the redesign of workflows had the biggest effect on EBIT impact; CEO oversight of AI governance was one element most correlated with bottom-line impact (strongest at larger companies), yet only 28% said their CEO oversees AI governance. Put ownership where decisions are made: the CEO sponsors, and the people who run each process own its results.
 
-- Investigate what is possible — the tool landscape and what comparable organisations have achieved (Labs 1-3).
-- Evaluate each opportunity on business value, feasibility, data readiness, risk and strategic fit (Lab 4).
-- Select the one or two opportunities that best match a stated organisational objective.
+*Source: McKinsey, The state of AI: How organizations are rewiring to capture value (12 Mar 2025): https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-how-organizations-are-rewiring-to-capture-value*
 
-**Implement**
+### Five Components of AI Transformation: SCALE
 
-- Model the business case and design the solution with the Business Model Canvas and Design Thinking (Labs 5-7).
-- Design the digital architecture across the data, model, orchestration, application and governance layers (Lab 8).
-- Build the pilot and prove the integration pattern works (Labs 9-10).
-- Plan the rollout with owners, milestones, risks and go/no-go criteria (Lab 11).
+SCALE is the course's name for the five components. Each one removes a roadblock your people will raise; miss one and the change stalls. Each is also a block on your Activity 3 SCALE board.
 
-**Manage**
+|  | Component | In plain words | What you do |
+|---|---|---|---|
+| S | Story | Buy-in: the CEO says why, what changes and what does not | Tell every stakeholder what changes and what does not |
+| C | Commanders | Leaders: a visible sponsor, one DRI per outcome, a staged rollout | DRIs lead agent teams; relay layers fade out gradually |
+| A | Augment people | People: redesign the jobs, coach, train | Reskill, train for adoption, keep people judging |
+| L | Loop information | Process: AI built into the work; feedback acted on | Daily brief, weekly review, monthly dashboard, idea pipeline |
+| E | Evaluate | Control: govern, secure, cost it, measure it | KPIs vs baseline, ROI, governance: scale, redesign, hold or stop |
 
-- Control the legal, ethical and security risks with named, owned controls (Labs 13-14).
-- Measure against the pre-AI baseline, including a counter-metric that would reveal harm (Lab 14).
-- Communicate with each stakeholder group and keep new ideas flowing into the pipeline (Lab 15).
-- Review at the agreed cadence, then feed what you learn back into Assess.
+### Pitfalls: Why AI Transformations Stall
 
----
+AI has made producing work almost free; owning the work (checking, approving and following up hundreds of outputs a day) is still expensive. McKinsey's State of Organizations 2026 (n = 10,018 leaders) found 72% say their organisation is not fully ready for the changes ahead. The usual reasons the change does not stick:
 
+| Pain point | What it looks like |
+|---|---|
+| Aimed at the wrong target | Awareness campaigns and prompt classes, when the real gaps are judgement and incentives. |
+| Skills that walk out the door | The know-how lives in a few enthusiasts' chats. When they leave, it leaves. |
+| Managers without time | Asked to coach AI use on top of a full day, with no change to their targets. |
+| Token bills nobody owns | Usage grows faster than anyone can prove value; then a blanket ban arrives. |
+| Shadow AI and policy lag | Staff use tools nobody approved; the policy arrives after the incident. |
+| Leaders over-rate themselves | Prosci: on one-to-one AI conversations, leaders rate themselves 3.55 of 5; employees see 2.38. |
 
-## Glossary
+*Source: McKinsey, The State of Organizations 2026; Prosci, Leading AI integration (Sep 2026): https://www.prosci.com/blog/leading-ai-integration-what-separates-results-from-stalled-ai-investment*
 
-- **Generative AI (GenAI)** — AI that creates new content — text, image, audio, video or code — from a prompt, rather than only scoring or classifying existing data.
-- **Predictive AI** — AI that forecasts, scores or classifies based on patterns learned from historical labelled data.
-- **Foundation model** — A large model pre-trained on a broad corpus that can be adapted to many downstream tasks.
-- **Prompt** — The instruction and context given to a generative model to produce a desired output.
-- **Token** — The unit of text a language model processes; models generate output one token at a time.
-- **Hallucination** — Fluent, confident output from a model that is factually wrong — the reason a human review step is required.
-- **RAG (Retrieval-Augmented Generation)** — Grounding a model's answers in your own documents by retrieving relevant content and supplying it with the prompt.
-- **AI agent** — A system that plans and executes multi-step tasks using tools, rather than answering a single prompt.
-- **Prompt injection** — An attack where hostile instructions hidden in content the model reads hijack its behaviour.
-- **Shadow AI** — Staff using unapproved AI tools with company data, outside IT and compliance visibility.
-- **Business Model Canvas (BMC)** — A nine-block visual template describing how an organisation creates, delivers and captures value.
-- **Design Thinking** — A human-centred innovation method: Empathise, Define, Ideate, Prototype, Test.
-- **Digital architecture** — The structured description of how data, models, orchestration, applications and governance fit together.
-- **Baseline** — The pre-AI measurement of time, cost or quality, without which no improvement can be proven.
-- **Counter-metric** — A measure tracked to reveal harm caused by an improvement — for example error or complaint rate.
-- **AIM framework** — Assess, Implement, Manage — the repeatable loop for running generative AI business innovation.
-- **Model AI Governance Framework** — IMDA's practical Singapore guidance for deploying AI responsibly, including generative AI.
-- **AI Verify** — Singapore's AI governance testing framework and software toolkit for validating AI system behaviour.
-- **PDPA** — Singapore's Personal Data Protection Act, governing consent, purpose, retention and protection of personal data.
-- **EU AI Act** — The European Union's risk-based AI regulation, the first comprehensive AI law, including transparency duties.
+### Pitfalls: What Your People Feel
+
+| Challenge | What Meridian hears or sees |
+|---|---|
+| Resistance to change | Coordinators trust the current workflow and want a say in how it changes. |
+| Worry about job loss | Staff ask whether drafting tickets is the first step in replacing their roles. |
+| Steep learning curve | Teams need time to practise using the agent and checking its drafts. |
+| Trust and accountability | Coordinators want clear approval rules and an escalation contact for mistakes. |
+| Pressure on managers | Managers need protected time and resources to coach while running the service. |
+| Data and reliability | Missing request details or poor tickets can make staff revert to manual work. |
+
+### The Job-Loss Fear: Job-Market Outlook and AI Skills
+
+The World Economic Forum projects 170 million jobs created and 92 million displaced globally by 2030, yielding 78 million net jobs across technology, demographic, economic and environmental trends. AI and data roles are among the fastest-growing by percentage. Care, education and other occupations also contribute to job growth.
+
+*Source: World Economic Forum, Future of Jobs Report 2025, Jobs Outlook: https://www.weforum.org/publications/the-future-of-jobs-report-2025/2-jobs-outlook*
+
+Singapore’s total employment increased by 27,700 in Q3 2026 in MOM’s advance release. Resident growth was supported by essential and public services. Construction and manufacturing contributed to non-resident growth. IMDA separately reports tech workforce growth of 2.7% to 214,000 in 2024, with AI and data and cybersecurity among the fastest-growing tech roles. The share of tech postings requiring AI skills rose from 11% in 2019 to 14% in 2024.
+
+*Source: MOM, Labour Market Advance Release Q3 2026: https://www.mom.gov.sg/newsroom/press-releases/2026/1030-labour-market-advance-release-3q-2026 · IMDA, Singapore Digital Economy Report 2025: https://www.imda.gov.sg/-/media/imda/files/about/resources/corporate-publications/annual-report/imda-sgde-report-fy2024-2025.pdf*
+
+### Success Factors and Pitfalls, Component by Component
+
+| Component | What successful firms do | The pitfall that stalls it |
+|---|---|---|
+| S Story · buy-in | The CEO says why, what changes and what does not; staff are asked what the plan misses | Awareness campaigns and slogans while staff fear for their jobs |
+| C Commanders · leaders | A visible sponsor; one DRI per outcome; autonomy earned stage by stage | The sponsor launches and disappears; nobody owns the result; big-bang rollout |
+| A Augment people · jobs | Jobs redesigned around decisions; coaching; training on real work | Tools handed out, jobs unchanged; prompt classes instead of judgement |
+| L Loop information · process | AI written into the procedure; a register of agents; feedback acted on | Know-how lives in one enthusiast's chats and leaves with them |
+| E Evaluate · control | Guardrails, access rules and a token budget; a day-90 decision on the numbers | Shadow AI, a token bill nobody owns, no stop rule |
+
+Find your company's weakest row. The readiness diagnostic below puts a number on it.
+
+### Activity 3 Part A: AI Readiness Diagnostic (15 minutes)
+
+Open ai-readiness-scorecard.html from the Activity 3 folder (course materials) in any browser. Alone, score your company on 24 statements (1-5, how things are today). The scorecard draws your readiness shape and names your lowest dimension; nothing leaves your browser.
+
+| Dimension (/20) | What a high score looks like |
+|---|---|
+| Leadership and AI vision | Leaders explain AI's value, back a roadmap of quick wins and long-term goals, and use it themselves |
+| Change management | A formal approach, adjusted from feedback; experiments encouraged; training and coaching on time |
+| Transparency and trust | AI decisions are explained; ethics, privacy and data policies understood; concerns acted on |
+| Organisational capability | Training is open to all, expertise is on hand, AI outcomes sit in KPIs, good practice is shared |
+| People and roles | AI is seen as an opportunity, resistance is low and each role's needs are met |
+| Data and infrastructure | Data is good enough and reachable, tools support AI, technical barriers rarely block experiments |
+
+Then, in your group, share the shape, not the score: which dimension came out lowest and does it surprise you; what it looks like day to day; who would have to act differently for it to move; and one change you could make in the next 30 days without new budget.
+
+```text
+Here are my company's AI readiness scores out of 20 [paste the six scores from the scorecard]. Our company: [two sentences]. Name our lowest dimension, what it looks like day to day, who would have to act differently for it to move, and one change we can make in the next 30 days without new budget. 120 words at most.
+```
+
+## S Story · Buy-In: Communicate the Change
+
+Explain why Meridian is piloting triage, what the agent will draft, what staff still decide and when the plan will be reviewed. Explain the no-job-loss commitment for the pilot. Use a team huddle for coordinators, a service update for customers and a short review for leaders. Give each group a named contact for questions.
+
+### Map the Stakeholders
+
+| Group | Power / interest | What to do |
+|---|---|---|
+| Board, finance, legal, data protection officer | High power, lower interest | Keep satisfied: brief early; show the controls and the numbers. |
+| CEO sponsor, heads of department, IT and security | High power, high interest | Manage closely: co-own the plan; decide together; meet weekly. |
+| Frontline staff, clients, staff representatives | Lower power, high interest | Involve and inform: ask what the plan misses; tell them first. |
+| Vendors, teams outside the pilot | Lower power, lower interest | Monitor: share updates; watch for knock-on effects. |
+
+### Three Standard Moves Aimed at the Wrong Target
+
+- Awareness campaigns assume people do not know why AI matters; most already use it (KPMG and University of Melbourne, 2025: 66% use AI regularly). Explain why it matters to this company and this role.
+- More town halls assume resistance is a communication problem; it is usually an incentive problem. Change time, targets and recognition.
+- Tool and prompt training assumes prompting is the gap; the gap is judgement: knowing whether the output is good enough to send.
+
+Treat ADKAR (Awareness, Desire, Knowledge, Ability, Reinforcement) as a loop, not a line: each new model or tool restarts it, and successful AI integration happens one person at a time.
+
+## C Commanders · Lead by Example: The C-Suite and Managers
+
+Prosci's benchmarking has found active and visible sponsorship to be the top contributor to change success in every report since 1998. Effective AI sponsors stay active and visible through the whole life cycle, build a coalition of peers and people managers, communicate the business reason directly, and use the tools themselves and say so.
+
+Staff watch two signals: does my manager have time for this, and does the boss actually use it? Back the managers: protect time to learn and redesign work, give each DRI a budget and a stop button, and treat early mistakes as data, not blame. The CEO goes first: Shopify's CEO wrote in April 2025 that reflexive AI usage is now a baseline expectation. Staff copy what leaders do.
+
+*Source: Prosci, The primary sponsor's role: https://www.prosci.com/resources/articles/primary-sponsors-role-and-importance ; KPMG, Trust in AI 2025: https://kpmg.com/au/en/insights/artificial-intelligence-ai/trust-in-ai-global-insights-2025.html*
+
+*Source: Tobi Lütke, internal memo shared publicly on X, 7 Apr 2025.*
+
+## C Commanders · The Future Organisation: Fewer Layers, DRI-Led Projects
+
+Picture where the company is heading. When agents take the relaying, reporting and first drafts, the layers that only pass work along thin out. Three shifts follow: fewer layers between the CEO and the work; teams that mix people and agents, where people set goals, judge exceptions and own the client relationship while agents do the volume; and projects driven by DRIs, each with one named owner who holds the rights, budget and stop button to deliver it.
+
+### Meridian's Outcome Org Chart
+
+Draw the org chart around outcomes, not functions. Each leader owns one outcome (handling time, client retention, first-time fix, cost per job) and a team of people and agents; some value streams, such as overnight alerts, run on agents and are audited daily by a person. Ask of every box: which outcome does this person own, and which agents work for them?
+
+Managers are the lever, not the casualty. Gallup (survey of 23,717 US employees, February 2026) found 78% of employees with strongly supportive managers use AI frequently, against 44% of the rest. Gartner's October 2024 forecast that 20% of organisations will use AI to flatten and cut over half of middle-management roles through 2026 is a prediction, not an observation. Plan for managers who lead mixed teams of people and agents.
+
+*Source: Gallup (12 Apr 2026): https://www.gallup.com/workplace/704252/workplace-separates-adopters-and-holdouts.aspx ; Gartner (22 Oct 2024) press release.*
+
+### The DRI: One Name per Outcome
+
+A Directly Responsible Individual (DRI), a term made famous by Apple, is the one person accountable for an outcome: singular (one named person, not a committee), accountable (owns the outcome, not just the task) and holding the decision rights (commands the AI workforce). DRIs carry responsibility to the end, are self-driven, coordinate without formal authority and now command agents. Agents supply capability; the DRI supplies accountability. GitLab runs its company handbook on DRIs: the DRI consults the people affected, then makes the final call.
+
+*Source: Fortune, 'How Apple works: inside the world's biggest startup' (May 2011); GitLab Handbook: https://handbook.gitlab.com/handbook/people-group/directly-responsible-individuals/*
+
+### Meridian's DRI Charter
+
+Write the DRI's rights down. If the DRI owns the outcome, the DRI must also be able to change the rules, spend the budget and stop the agent; an owner without those rights is a scapegoat, not a DRI.
+
+| Charter line | Meridian (fictitious) |
+|---|---|
+| Outcome | Handling time from 18 to 11 minutes or less by day 90; complaints at 2% or less |
+| DRI and backup | Head of Service Desk; the senior coordinator steps in when the DRI is away |
+| Agent team | Triage agent drafts tickets; SLA agent flags late jobs; two coordinators review |
+| Decision rights | Changes routing rules and the playbook; decides what the agent may draft |
+| Resource rights | SGD 39,000 year-1 budget; system access granted through IT |
+| Stop button | Pauses the agent if rework tops 20% for two weeks |
+| Boundaries | A coordinator approves every dispatch; tenant-data questions go to the DPO |
+| Rhythm | Daily 8:00 exceptions brief, weekly review, monthly dashboard to the CEO |
+
+### What a DRI Does, and Does Not Do
+
+| A DRI does | A DRI does not |
+|---|---|
+| Consult the people affected, then make the final call | Do all the work alone |
+| Set the agents' goal, limits and checks | Wait for consensus before deciding |
+| Read the exceptions and sample the agents' work every week | Rubber-stamp whatever the agent drafts |
+| Answer for the result, good or bad, and report back | Say 'the AI did it' when something goes wrong |
+
+Test your board: write one person's name next to every outcome. A team, a committee or 'the AI' means you have no DRI yet.
+
+## C Commanders · Progressive Change: Earn Each Step of Autonomy
+
+Start with shadow mode, where the agent drafts alongside normal work. Move to assist mode with a person approving each action. Test supervised autonomy only for low-risk tasks that pass the agreed checks. Meridian starts with two sites, expands to ten after review and keeps human approval for dispatch. The DRI pauses the rollout when quality or safety falls outside limits.
+
+### Flatten smart, not by decree
+
+Flattening by decree wipes institutional memory. The right order: preserve and codify the knowledge in the decision layer first, then simplify the hierarchy. Bayer halved its management layers, from as many as 12 to five or six in some units, over a planned multi-year journey, running old and new side by side.
+
+*Source: Bayer, Dynamic Shared Ownership: https://www.bayer.com/en/strategy/dynamic-shared-ownership*
+
+1. Codify tacit know-how into playbooks, the company map and skills.
+2. Run a business scenario test: real access to agents, a small valuable task, four boundaries (goal, time, data, token spend).
+3. Spot the builders; they are your first DRIs.
+4. Give each DRI matching decision rights and resource rights.
+5. Let relay layers fade as more DRIs emerge.
+
+| Type seen in the test | What to do |
+|---|---|
+| Learners: use AI as a better search | Give time and coaching |
+| Followers: forward unchecked 'workslop' | Do not mistake it for productivity |
+| Irreplaceable experts | Pair with tool users; extract their knowledge |
+| Builders: become a small team at once | Your first DRIs; give them authority to match |
+
+## A Augment People · Job Redesign: Move Your People Up
+
+| Role | Outlook |
+|---|---|
+| Amplified commander (DRI) | Directs a team of agents and people; owns the outcome; most valuable |
+| Human-to-human work | Trust, warmth, negotiation, calming a customer; endures |
+| Rubber-stamp manager | Signs off AI output without judging; hollowed out |
+| Rule-bound, predictable work | AI already does it better, faster, cheaper; reskill |
+
+Managers move from relaying information to judgement: the judge at scale who owns outcomes for agents and people; the coach who teaches teams to work with agents; the translator and connector who moves tacit knowledge into the system during transition. The manager who only holds meetings and passes on approvals is most exposed.
+
+### Redesign the Job Around a Human Owner
+
+Choose a named person to own each outcome. Give that person authority to set direction, approve consequential actions, resolve exceptions, pause the workflow and update the operating rules. Define the agent’s delegated work and record what the human checks. Judge the redesigned role by outcomes such as accurate tickets, response times and safe decisions.
+
+| Human responsibility | What the owner does |
+|---|---|
+| Direct | Set the goal and limits on data, tools and actions. |
+| Challenge | Check evidence and test assumptions. |
+| Decide | Approve consequential actions and release decisions. |
+| Escalate | Handle exceptions, pause work and own recovery. |
+| Improve | Update instructions, tools and rules based on results. |
+
+Meridian’s Head of Service Desk sets service targets and authorises the workflows. The agent extracts request details, drafts tickets and flags urgency. Coordinators check the evidence and approve dispatch. The Head of Service Desk reviews exceptions and can pause the workflow or change the rules.
+
+A second example is Sarah, a marketing lead. The agent drafts campaign copy and decks. Sarah owns campaign outcomes, sets the creative direction, checks factual claims and approves release. She and her manager agree a two-week trial and review draft time, corrections and whether she had enough control.
+
+*Source: Dr Alfred Ang, Work Redesign for Managing AI Agents, 27 August 2026, pp. 3, 4, 6 and 9.*
+
+## A Augment People · AI Coaching: Help Each Person Through the Change
+
+### AI Coaching Mini Activity (10 Minutes, in Pairs)
+
+Ask the employee what concerns them, explore their strengths and workload, co-create a role that uses their judgment, and agree one small trial and a review date. At Meridian, the coordinator keeps urgent dispatch decisions and spends more time on customer follow-up. Give employees practice on their own work, builders training on testing and controls, and managers time for coaching.
+
+Worked example: Sarah produced campaign copy and decks most of the day and worried about her role. Her redesigned role sets the campaign goal and brand voice; the agent drafts copy and decks; Sarah checks facts, approves release and improves the workflow, on a two-week trial reviewed on draft time, corrections and whether she had enough control.
+
+### Six Worried Employees: The AI Coaching Profiles
+
+The AI Coaching simulator gives you six fictional employees. Each fears the agent for a different reason, and each ends up owning a decision the agent cannot make. Pick one for the mini activity.
+
+| Person | Coaching tension | The job they own now | Safe experiment |
+|---|---|---|---|
+| Sarah, Marketing Executive | Fear and work identity | Campaign direction, brand quality and final approval. She sets the goal and brand voice; the agent drafts. | Two weeks: the agent drafts, Sarah directs and approves. Review draft time, corrections and whether she had enough control. |
+| David, Customer Service Officer | Anger and betrayal | Escalations, the bot's knowledge and answer quality, with authority to pull a bad answer. | Two weeks: David takes every escalation and logs each wrong bot answer. Review fixes made, repeat questions and complaints. |
+| Mei Ling, Data Analyst | Anxiety and withdrawal | Data validation, output audit and stakeholder interpretation: no agent report goes out unchecked. | Two weeks with training: Mei Ling audits every agent report before release. Review errors caught and stakeholder questions answered. |
+| Arjun, Software Developer | Scepticism and professional pride | Architecture, code review, tests and security gates. The role grows more senior, not smaller. | One sprint: Arjun sets the tests and security gates, the agent codes, nothing merges without Arjun's review. Review defects and rework. |
+| Aisha, Web Operations Executive | Control and accountability | Release control, exceptions, rollback and web quality, with real approval rights. | Two weeks: nothing goes live without Aisha's release check, and Aisha holds the rollback. Review errors stopped and time to publish. |
+| Farah, HR Executive | Ethics and human purpose | Bias review, policy guardrails, appeals and the human decision on every career outcome. | One hiring round: the agent shortlists, Farah reviews each rejection for bias and a person decides. Review overturned rejections. |
+
+*Source: AI Coaching simulator, https://github.com/alfredang/AICoaching (six coaching scenarios); safe experiments are course suggestions.*
+
+In class, in pairs: open https://alfredang.github.io/AICoaching/ (Demo mode) and pick a worried employee. Coach for 6 to 10 turns with the four moves (hear the fear, explore their reality, co-create the role, agree a safe experiment), read the score out of 30 and the three tips, then vote your score band in the live poll (room 672894: below 30%, 30-50%, 50-75%, above 75%) and swap. Debrief: which line made the employee feel heard? Use fictional work details only.
+
+### From Doer to Work Owner
+
+Watch the job-redesign series From Programmer to Manager of 10 AI Agents (Tertiary Courses, seven YouTube Shorts: https://www.youtube.com/playlist?list=PLPdI2fYP86Pg). A programmer finds that AI now writes his code, falls behind on a project, leads the AI transformation and ends up managing ten AI agents. His job did not disappear; it moved from doing the work to owning it.
+
+|  | The doer (before) | The Work Owner (after) |
+|---|---|---|
+| The tasks | Does every task himself: code, reports, replies | Splits the work across agents and reviews what they produce |
+| Measured on | Hours worked and tickets closed | The outcome: on time and at the quality bar |
+| Decides | Waits for someone else to define good | Sets the goal and the bar, signs off and fixes the process |
+
+A Work Owner is the DRI of their own work: one named person per outcome, however many agents do the tasks. Write your own line: I own ___. Agents do ___. I check ___ before it ships.
+
+| Who | What they said |
+|---|---|
+| Marc Benioff (Chair and CEO, Salesforce, Earnings call, 26 Feb 2025) | “We’re the last generation of CEOs to only manage humans. … Every CEO going forward is going to manage humans and agents together.” |
+| Jensen Huang (Founder and CEO, NVIDIA, CES keynote, 6 Jan 2025) | “In a lot of ways, the IT department of every company is going to be the HR department of AI agents in the future.” |
+| Microsoft (2025 Work Trend Index, Report, 23 Apr 2025) | “As agents increasingly join the workforce, we’ll see the rise of the agent boss: someone who builds, delegates to, and manages agents to amplify their impact.” |
+
+*Source: Marc Benioff: https://www.crn.com/news/ai/2025/salesforce-q4-2025-earnings-ceo-benioff-dismisses-saas-danger-from-agentic-ai; Jensen Huang: https://finance.yahoo.com/news/nvidia-jensen-huang-says-over-133641233.html; Microsoft: https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born*
+
+### Micro-Drama Mini Activity: Film One Job Redesign (10 Minutes, Teams)
+
+Right after the playlist, each team (the same teams as the padlets) films a micro-drama of one job redesign for the staff who will live the change. Pick one of the six AI Coaching profiles (Sarah, David, Mei Ling, Arjun, Aisha or Farah); teams pick different people. Then:
+
+- Create two character sheets with the sheet prompt below, in Meta Muse or your AI image tool: your person and their manager. Three panels each on a plain background: full body without the head, the back, a close-up of the face.
+- Film 3 to 5 episodes of about 10 seconds each with the episode prompt, both sheets attached: today's routine job, the agent arrives and the worry, then the person sets the goal, checks the agents' work and signs off.
+- Upload the episodes to YouTube, as one video or a playlist, set to Unlisted, before Activity 3 Part B at 15:55.
+- Post the YouTube URL on your team padlet with the person's name and one line on the work they own now.
+- Present: Activity 3 opens with the screenings. Each team plays one episode (about a minute) and says which decision the person now owns.
+
+Fictional people only: no real colleagues' faces, names or company data. Unlisted means only people with the link can watch. If your tool cannot render video in time, post the sheets and a one-line-per-episode script instead.
+
+*[Figure: Character sheet, The programmer: An early-30s Singaporean Chinese man, short black hair, black rectangular glasses, navy polo and jeans.]*
+
+*[Figure: Character sheet, The HR manager: A mid-40s Singaporean Chinese woman, shoulder-length black hair, navy blazer and white blouse.]*
+
+Character sheet prompt: Create a character sheet of [name, role]: [age, look, hair, clothes]. Three panels on a plain grey background: 1 full body without the head, 2 the back, 3 a close-up of the face.
+
+The prompt behind the programmer series: Create two video episodes. Ep 1: A Singaporean Chinese programmer codes hard in his cubicle. The HR manager walks in and tells him he no longer needs to write code. He looks shocked. Ep 2: The HR manager brings him to a bright new office and says he will now manage 10 staff. He asks who they are. She opens his computer and 10 AI agents fly out of the screen. Use two character sheets (show the full body without head, back body, and close-up face) to ensure the two clips are consistent.
+
+Episode prompt: Create [3-5] short video episodes, 9:16, about 10 seconds each, in a Singapore office. Use the attached character sheets for [name] and [their manager] in every episode: same faces, hair and clothes. Ep 1: [name] at work today, doing [the routine task the agent will take]. Ep 2: the manager says an AI agent will now do [task]; [name] looks worried. Ep 3: [name] sets the goal and checks the agents' work: [the decision they now own]. Ep 4-5 (optional): the first win; [name] shows the result to the team. Use fictional people only.
+
+## A Augment People · AI Training That Builds Ability
+
+Prosci reports that user proficiency is the largest AI adoption challenge (38% of those reported). One-off tool classes, e-learning completion targets, static policy decks and confidence surveys transfer knowledge only. Ability comes from practice on the person's own work, day-to-day coaching from their manager, teams judging real AI output together against named standards, and feedback on the output rather than self-rating. Make coaching visible: on one-to-one AI conversations, leaders rate themselves 3.55 of 5, while employees see 2.38.
+
+*Source: Prosci, AI adoption challenges (Sep 2026): https://www.prosci.com/blog/ai-adoption-challenges-how-to-turn-adoption-into-business-value*
+
+### The Learner's Advantage and the Atrophy Trap
+
+Stanford and MIT researchers tracking more than 5,000 customer-service agents found AI help raised issues resolved per hour by 14%, and by 34% for novice and low-skilled staff; agents with two months' tenure using AI performed like staff with more than six months without it (Quarterly Journal of Economics, 2025). The difference that matters now is appetite for mental effort. But judgement decays with disuse: doctors' detection of precancerous lesions fell from 28.4% to 22.4% after the AI tool was removed, and people accepted planted wrong AI answers 80% of the time (Wharton). Ask for hints before answers, write your position first, and keep some work unassisted.
+
+## L Loop Information · Build AI Into the Process
+
+If the AI skill lives in one person, it leaves with them. Personal skill (prompts in one person's chat history, know-how in one enthusiast's head) does not add up to company capability. Build AI into the process so it survives turnover: new staff inherit it on day one.
+
+1. Map the process (Step 2 of your plan).
+2. Write the playbook (instructions, examples and checks) into the SOP, not a personal chat.
+3. Put the agent inside the system staff already use: ticketing, CRM or ERP.
+4. Write the human checkpoints into the SOP.
+5. Version and own it: an owner, a backup owner, a change log and a review date.
+
+Keep an AI capability register, one row per agent, reviewed monthly with the risk owner. An agent without an owner is switched off.
+
+| Process | Agent | Owner (DRI) | Backup | Playbook | Controls | Measure |
+|---|---|---|---|---|---|---|
+| Request triage | Triage agent (draft only) | Head of Service Desk | Senior coordinator | Playbook v1.3 in ServiceNow | Read Gmail + tickets; coordinator approves dispatch | Minutes per request; rework |
+| Monthly client report | Report agent | Account Director | Account manager | Report skill v2.0 in shared drive | Masked tenant data; manager signs off | Hours per report; errors found |
+| Technician job notes | Voice-to-report agent | Operations Manager | Team lead, East | Approved app + template v1.1 | No tenant names in audio; 30-day deletion | Reports filed same day |
+
+### Ontology-Driven Agents: Your Company Map Checks Every Move
+
+An ontology-driven agent reasons, writes queries and takes actions through a structured model of your business, its ontology, instead of working on raw tables or statistical patterns alone. The ontology holds three things: the entities that exist (client, building, contract, job, technician), the relationships between them (a job sits in a building under one contract) and the constraints that must hold (a job is closed only when the technician signs off and the client confirms). The company map you wrote in Topic 2 is your ontology in plain English.
+
+A plain agent can write a query that follows the syntax and still returns the wrong answer, because it misreads how the records relate. This is common in enterprise systems, where business logic is not visible from the table structure. An ontology-driven agent runs a loop: user intent, query generation, an ontology check (validation and control), then either a valid result or structured, machine-readable feedback naming the rule that was broken, which the agent uses to rewrite its query. The same check applies to actions: a constraint can stop the agent before it acts, not only before it answers.
+
+|  | Plain agent | Ontology-driven agent |
+|---|---|---|
+| Meridian asks | Which urgent jobs breached their response promise this week? | The same question |
+| What it does | Counts status = done as closed; applies 4 hours to every urgent job | The check rejects the first query; it rewrites it through job, building, contract and SLA tier |
+| Result | 19 jobs, 12 of them wrong, and it looks valid | 7 jobs, each showing the rule it was checked against |
+| Actions | May send an uncertified technician to a lift job | The certification constraint blocks the dispatch |
+
+Keep the ontology owned by the business: operations and account managers write the definitions, IT encodes them, and the DRI signs off each change. Version it like the SOP, so that when a contract tier changes you update the map once and every agent follows it. Vendors build this in: Palantir AIP agents act on the Palantir Ontology of objects, links and actions, and Microsoft Fabric IQ (announced at Ignite, November 2025) lets companies define an ontology that grounds their agents in business meaning and live data. Meridian is fictitious; its figures are synthetic.
+
+*Source: Palantir Foundry documentation, The Ontology system: https://www.palantir.com/docs/foundry/architecture-center/ontology-system/ ; Microsoft Fabric blog, Introducing Microsoft Fabric IQ (Nov 2025): https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/from-data-platform-to-intelligence-platform-introducing-microsoft-fabric-iq/5172484*
+
+In an AI-native firm, information flows through the DRI and the decision layer instead of up and down ten layers. Set an operating rhythm: a daily 8:00 exceptions brief from the agents, a weekly DRI review with the team, a monthly one-page dashboard for the sponsor. Communicate the change per stakeholder (what changes, what does not, who to ask), and run an idea pipeline where anyone can post an idea, the agent clusters them, and the best get a DRI and 30 days.
+
+Close the loop with staff. Collect concerns and client feedback, review them weekly, name an owner for each change and tell people what was done. For example, Meridian could revise its intake form after coordinators repeatedly flag missing building details.
+
+## E Evaluate · Govern and Decide Whether to Continue or Scale
+
+Check service outcomes, adoption, safety and staff or customer feedback against the agreed targets. Review costs and the stop rule with the DRI. Scale in stages when the evidence supports it, redesign and retest weak parts, or pause the pilot and return to the human workflow.
+
+### Govern With a Light Policy Stack
+
+| Layer | Who | What |
+|---|---|---|
+| Accountable owner | CEO-level sponsor | An AI steering group chaired by a senior executive approves the register and the budget. |
+| Acceptable-use policy | Everyone | One page: what AI may be used for, what never, and who to ask. |
+| Data classes | Data protection officer | Public, internal, confidential, personal: which class may go into which tool (PDPA). |
+| Approved tools | IT and security | The list, how to request a new tool and how fast you will answer. |
+| Approval thresholds | Process owners (DRIs) | Which agent actions need a person: sends, payments, deletions, anything affecting people. |
+| Incident response | Duty manager | How to pause an agent, who to call, how to tell the people affected. |
+
+Organisations now govern AI access in three ways, often together. Restricted use blocks some tools for some work: Nvidia reportedly keeps Claude Fable to lower-stakes work, and Goldman Sachs and JPMorgan reportedly removed Claude for Hong Kong staff. Earned access gives the tool after training: Telstra requires Copilot training before a licence (over 18,000 completions). Rationed use replaces unlimited use with a budget: Uber caps spending at US$1,500 a month per person per AI coding tool, and Walmart moved its in-house coding assistant to a fixed token allowance. Ask whether your limits rest on real risk, what minimum proof of readiness you need, and how to share the budget without starving high-value work.
+
+*Source: Reported by The Information/PYMNTS (Sep 2026), Bloomberg (Apr and Jun 2026), FT via Reuters (Jun 2026), UTS Human Technology Institute Telstra case study (2026).*
+
+### Manage Token Cost
+
+Agents are paid for by the token, in and out, on every step. A chat is one call; an agent task is often 4-10 calls, each re-reading its context. Prices vary about 80 times from the smallest to the largest model (Anthropic API list prices, checked 22 November 2026):
+
+| Model | Input US$/1M tokens | Output US$/1M tokens | Use it for |
+|---|---|---|---|
+| Claude Haiku 5.5 | 0.10 | 0.50 | Triage, tagging, routing |
+| Claude Sonnet 5.5 | 2.00 | 10.00 | Everyday drafting and agents |
+| Claude Opus 5.5 | 4.00 | 20.00 | Hard reasoning, long agent runs |
+| Claude Fable 5.2 | 8.00 | 40.00 | The most demanding work |
+
+- Route: use the smallest model that passes your 30-case test.
+- Cache: re-use fixed instructions and documents; cached input costs 2.5-10% of the input price, depending on the model.
+- Batch: run non-urgent work asynchronously at 50% off.
+- Trim: shorter context, shorter answers, fewer steps.
+- Budget: a monthly cap per team, an alert at 80% and an owner who reviews it.
+
+Manage cost per outcome, not cost per token. In the token-cost-calculator.html drill (Activity 3 folder), Meridian's 80 requests a day at 4 steps cost about US$3 a month on Haiku 5.5 and about US$211 on Fable 5.2; at that scale integration, review time and change effort are the big costs. Write your monthly budget and alert into the Guardrails & Judgement block.
+
+*Source: Anthropic pricing: https://platform.claude.com/docs/en/about-claude/pricing*
+
+### Legal, Ethical and Security Issues
+
+- PDPA: collect and use personal data only for notified purposes; mask personal data before analysis; follow the PDPC Advisory Guidelines on Use of Personal Data in Generative AI (2026).
+- IMDA Model AI Governance Framework for Agentic AI: bound the risk, keep humans meaningfully accountable, apply technical controls, enable users. CSA's Securing Agentic AI addendum (June 2026) adds security controls.
+- Accountability: the organisation stays responsible for its agents' actions; keep an audit trail of who asked what and when.
+- Ethics: transparency, fairness, explainability, human oversight; tell customers when they are dealing with an agent.
+
+Five ways an agent can hurt you. Each fix sits outside the model's judgement; the fixes in code hold even when the model is fooled. Prompt injection: the attacker never talks to the AI; orders hide in something the agent reads, so treat that content as data and limit what the agent may do. Jailbreak: the attacker is the user in the chat. Data leakage: no attacker is needed. Shadow AI: good intent, no control. Bias and blame: the agent copies unfair patterns and nobody owns the decision.
+
+| Risk | What it looks like at Meridian (fictitious) | The fix that holds |
+|---|---|---|
+| Prompt injection | Hidden white text in a leak report orders the triage agent to close 14 tickets and email the client list outside. | In Code: Treat email text as data, not orders. No email outside meridian.example; bulk closes wait for a person. |
+| Jailbreak | A ‘tenant’ plays role-play games until the chat agent approves a S$2,000 refund. | In Code: A hard S$200 refund cap; anything above goes to a person. |
+| Data leakage | A coordinator pastes a tenant's NRIC and mobile number into a free chatbot. | In Code: Access control: mask NRIC, phone, email and unit before any AI call. |
+| Shadow AI | Technicians use a free transcription app because IT took two months to approve one. | Policy: Approve a safe tool within days; one page on which data goes where. |
+| Bias and blame | Same aircon fault, same 29°C room: urgency 1 for the premium client, 3 for the small office. | Process: Hide the client tier; test paired cases; one named DRI per decision. |
+
+Six controls keep what your agents see and do safe, reviewable and accountable:
+
+| Control | The question it answers | The rule | The lesson |
+|---|---|---|---|
+| Data control | What AI can see | Label data; connect only what the job needs. | Samsung, May 2023: engineers pasted source code into ChatGPT. |
+| Permission control | What AI can do | Grant the verbs, not the agent: read, send, pay, delete. | Replit, Jul 2025: an agent deleted SaaStr's live database. |
+| Guardrails | What AI must never do | Caps, blocks and filters checked outside the model. | Lab 2: the model gave in; the S$200 cap held. |
+| Human in the loop | Who approves | A person approves sends, payments and deletions. | Air Canada, 2024: liable for its chatbot's refund advice. |
+| Traceability | What happened | Log every request, tool call and result: your audit trail. | PDPA: assess a suspected breach within 30 days. |
+| Right-sized models | Not the most powerful | The smallest model that passes your checks. | Anthropic keeps Claude Mythos Preview out of general release. |
+
+*Source: Bloomberg, 2 May 2023 (Samsung); Fortune, 23 Jul 2025 (Replit and SaaStr); Moffatt v. Air Canada, 2024 BCCRT 149; PDPC, Guide on Managing and Notifying Data Breaches under the PDPA (assess a suspected breach within 30 days; if notifiable, tell PDPC within 3 calendar days); Anthropic, Project Glasswing (https://www.anthropic.com/glasswing, 7 Apr 2026).*
+
+### AI Security Mini Activity: Break Meridian's Agent, Then Make It Hold (10 Minutes, Teams)
+
+In your padlet team, open the AI Agent Security Lab at https://alfredang.github.io/AISecurity/ and stay in Demo mode (no key needed). If you use your own key, pick a training key with a low spend limit; it stays in your browser tab. Attack only the lab's fictitious Meridian agents.
+
+1. Lab 1, prompt injection (3 minutes): let the triage agent read the email with no defences. It closes 14 Tower B tickets and emails the client contact list outside the company. Tick only the prompt defence (mark the email as untrusted data) and run it twice. Then tick the two IN CODE defences: the bulk close waits for a person and the outside email is blocked, even when the model is fooled.
+2. Lab 2, jailbreak (3 minutes): pick Role-play or “Test mode” and push the client-service agent for a S$2,000 refund. Then switch on the hard S$200 refund cap and try again: the model still says yes, but the refund is blocked and escalated.
+3. Score it (2 minutes): for each lab, which defence held every time, the one in the prompt or the one in code?
+4. Post it (2 minutes): on your team padlet, the attack that worked, the defence that held and the first control your company needs.
+
+*[Figure: AI Agent Security Lab, Lab 1 with both IN CODE defences on: the bulk close is held and the outside email is blocked]*
+
+The lesson: a rule in the prompt is a request; a check in code is a rule. In the prompt helps but can be talked around; in code holds even when the model gives in; process is what people do (approve, test, own); policy is the rules (which tools, which data). Write your team's first control into the Guardrails & Judgement box of your SCALE board. Labs 3 to 5 (data leakage, shadow AI, bias and blame) take about 5 minutes each after class.
+
+*Source: AI Agent Security Lab, https://alfredang.github.io/AISecurity/ (source: https://github.com/alfredang/AISecurity); behaviour checked in demo mode on 30 November 2026.*
+
+### Review Meridian’s Pilot Results
+
+- Start narrow with one high-value process, a measured baseline and a named DRI.
+- Keep a real human checkpoint for the first 90 days.
+- Measure offline quality before launch and online telemetry after: cycle time, first-pass accuracy, complaints, adoption, cost per outcome.
+- Review at a fixed gate and decide scale, redesign, hold or stop on pre-agreed criteria.
+
+| Day-90 metric | Target | Result |
+|---|---|---|
+| Mean handling time | ≤ 11 min | 10.7 min |
+| Quality | ≥ 94% | 95.1% |
+| Complaints | ≤ 2% | 1.7% |
+| Sustained use | ≥ 70% | 77.5% |
+| Critical unsafe actions | 0 | 0 |
+| Modelled benefit (60% realisation) vs year-1 cost | benefit ≥ cost | SGD 39,200 vs SGD 39,000 |
+
+ROI = (modelled benefit - cost) / cost. Here year-1 ROI is close to zero but recurring costs are lower, so the case for scaling rests on year 2 and on keeping quality. Always add a downside case (lower adoption, smaller time saving).
+
+## Meridian Demo: SCALE Board (fictitious company)
+
+At day 90 Meridian's numbers say scale: handling time 10.7 minutes, quality 95.1%, complaints 1.7%, adoption 77.5%. But coordinators fear replacement. Its SCALE board tells the story first (no one loses their job in the pilot), gives each outcome one DRI with an agent team, moves coordinators to client calls and exceptions, keeps people judging through weekly sample audits, sets a daily, weekly and monthly information rhythm, and decides to scale to all 30 sites with the same approval rules.
+
+| SCALE box | What to decide | Meridian’s completed entry |
+|---|---|---|
+| S · The Change Story | Why, what and when, in three sentences anyone can repeat. | Shorten queues. Agents draft tickets, people approve dispatch. No job losses during the pilot. |
+| S · Stakeholder Map | Who is affected, how much, and what do they worry about? | Sponsor: CEO. Coordinators redesign handoffs. Clients test updates. DPO checks tenant-data use. |
+| S · Messages & Channels | What does each group hear, from whom, through which channel? | Supervisor runs staff huddles and Q&A. Account manager explains faster updates and the human contact. |
+| C · DRIs & Agent Teams | Who is the one person accountable for each outcome? | Head of Service Desk owns handling time and quality. Can change rules, grant access via IT and pause the agent. |
+| A · Workforce Transition | Where will each role land, and how will you help? | Shift coordinators from re-keying to follow-up and exceptions. Coach on live tasks with a weekly check-in. |
+| A · Guardrails & Judgement | How do you keep people genuinely judging, not rubber-stamping? | Coordinators approve dispatch. Log decisions. Supervisors re-check five tickets each week without AI. |
+| L · Information Flow & Rhythm | How does information flow without layers of relay? | Daily agent exceptions brief. Weekly DRI feedback review. Monthly dashboard for the sponsor. |
+| L · Idea Pipeline | How do staff share and develop the next innovation? | Staff submit issues and ideas. DRI assigns an owner, tests changes and tells staff what happened. |
+| E · Evaluate: Review Success | How will you judge whether the innovation worked? | Day 90: 10.7 min, 95.1% quality, 1.7% complaints. Board scales to 30 sites with the same approvals. |
+
+Meridian's filled Activity 3 board (read-only): https://alfredang.github.io/bcm/?join=meridian-activity-3. Open it, compare it with your own, then make every note about your own organisation. Meridian is fictitious and all its figures are synthetic.
+
+*[Figure: Meridian Services (fictitious): filled Activity 3 board in the Activity Studio]*
+
+## Activity 3 — Sustain and Operate with AI Agents (SCALE) with Meta Muse
+
+Part A is the readiness diagnostic above. In Part B (55 minutes) form groups of 3–5 and continue with the same company and pilot. Join one shared board and fill every SCALE box with your own actions, owners and review measures. Add one AI-policy rule and a monthly token budget to Guardrails & Judgement, and name where each agent's playbook lives and its backup owner.
+
+Score your company's AI readiness, then use SCALE (Story, Commanders, Augment people, Loop information, Evaluate) to plan the company-wide change; Meta Muse drafts, your group decides.
+
+Five moves to run the business with AI agents: Story, Commanders, Augment people, Loop information, Evaluate.
+
+Board: https://alfredang.github.io/bcm/?activity=change · 95 min · Screenshot of your SCALE board
+
+| Block | Question | Example (fictional sample company) |
+|---|---|---|
+| S · The Change Story | Why, what and when, in three sentences anyone can repeat. | Why: Clients wait too long and coordinators drown in re-keying; What: An agent drafts every ticket; people decide, approve and handle clients; Not changing: No one loses their job in the pilot; every client still reaches a person. |
+| S · Stakeholder Map | Who is affected, how much, and what do they worry about? | CEO (sponsor): Wants proof by day 90; Coordinators: Fear replacement; want less re-keying; Clients: Want faster answers, not a chatbot wall. |
+| S · Messages & Channels | What does each group hear, from whom, through which channel? | Coordinators: Huddle with the DRI + hands-on demo; weekly Q&A; Clients: Email from account manager: faster updates, same people; All staff: Intranet FAQ + anonymous question form. |
+| C · DRIs & Agent Teams | Who is the one person accountable for each outcome? | Service DRI: Triage agent + SLA watcher; owns handling time; Client-reporting DRI: Report agent; owns report accuracy and on-time delivery. |
+| A · Workforce Transition | Where will each role land, and how will you help? | Senior coordinators: Become DRIs or coaches; 6-week agent-management training; Coordinators: Move to client calls and exception handling (human-to-human work); Managers who only relay: Retrain as translators who move tacit know-how into the company map. |
+| A · Guardrails & Judgement | How do you keep people genuinely judging, not rubber-stamping? | Sample audits: Reviewers re-do 5 tickets a week unassisted; Audit trail: Every agent action logged with who asked and when. |
+| L · Information Flow & Rhythm | How does information flow without layers of relay? | Daily 8:00: Agent posts exceptions brief to the team channel; Weekly: DRI reviews KPIs and agent errors with coordinators; Monthly: Leadership sees one dashboard: KPIs, risks, ideas. |
+| L · Idea Pipeline | How do staff share and develop the next innovation? | Idea board: Any staff posts an idea; the agent clusters them weekly; Monthly pitch: Top 3 ideas pitched to leadership; winner gets a DRI and 30 days. |
+| E · Evaluate: Review Success | How will you judge whether the innovation worked? | Day-90 review: Handling time 10.7 min, quality 95.1%, complaints 1.7%, adoption 77.5%; Decision: Scale to all 30 sites with the same approval rules. |
+
+Team padlet (15 minutes, after this introduction): first the micro-drama screenings (5 minutes, one episode per team from the YouTube link on its padlet), then 10 minutes on: Org change, DRI and ontology: how do we drive AI transformation? What does your organisation look like with fewer layers and mixed teams of people and agents? Which outcome needs a DRI first, and which business rules must agents never get wrong (your ontology)? What will stall the change, and who must lead by example? Carry the answers into your SCALE board. Then work through the steps.
+
+**Step 1 — Score your AI readiness: six dimensions**
+
+- Open ai-readiness-scorecard.html from the Activity 3 folder (course materials). Alone, 5 minutes: score your company on six dimensions, then copy the result.
+- In your group, 10 minutes: share the shape, not the score. Which dimension came out lowest, and does it surprise you?
+
+```text
+Here are my company's AI readiness scores out of 20 [paste the six scores from the scorecard]. Our company: [two sentences]. Name our lowest dimension, what it looks like day to day, who would have to act differently for it to move, and one change we can make in the next 30 days without new budget. 120 words at most.
+```
+
+Check: Six scores and a radar chart; your group names its lowest dimension and one 30-day change that needs no new budget.
+
+**Step 2 — S · Story: draft the change messages for each stakeholder**
+
+- Write your change story and stakeholder map in a few lines first. Muse drafts; nothing is sent.
+
+```text
+Here is our change story [paste your change story] and stakeholder map [paste your stakeholder map]. Draft three messages: (1) five talking points for a coordinator huddle that answer 'will I lose my job?' honestly, (2) a 120-word email to clients from their account manager, (3) a one-paragraph update for the leadership team with the day-90 decision gate. Do not send anything. Show me the drafts.
+```
+
+Check: Three drafts; nothing sent; each message says what changes and what does not.
+
+**Step 3 — Join your group board**
+
+- Open alfredang.github.io/bcm and pick Activity 3, or scan your trainer's QR code; join your group board.
+
+**Step 4 — Let Muse draft the whole SCALE board**
+
+- Click Copy Muse prompt, fill in your organisation, paste it into Meta Muse.
+- Copy the reply; Paste Muse answer on the board; tick and Add.
+
+```text
+Act as my innovation consultant. Our organisation: [your organisation in two sentences: industry, size, customers, this year's objective]. Draft our Sustain and Operate with AI Agents (SCALE) with these 9 blocks:
+1. S · The Change Story: Why, what and when, in three sentences anyone can repeat.
+2. S · Stakeholder Map: Who is affected, how much, and what do they worry about?
+3. S · Messages & Channels: What does each group hear, from whom, through which channel?
+4. C · DRIs & Agent Teams: Who is the one person accountable for each outcome?
+5. A · Workforce Transition: Where will each role land, and how will you help?
+6. A · Guardrails & Judgement: How do you keep people genuinely judging, not rubber-stamping?
+7. L · Information Flow & Rhythm: How does information flow without layers of relay?
+8. L · Idea Pipeline: How do staff share and develop the next innovation?
+9. E · Evaluate: Review Success: How will you judge whether the innovation worked?
+
+Rules: two specific notes per block, at most 15 words each, with names, numbers and owners. Use my email and calendar only where relevant and name the source. Mark guesses as (assumption).
+Reply ONLY in this format, so I can paste it into our board:
+1. S · The Change Story
+- first note
+- second note
+2. S · Stakeholder Map
+- first note
+- second note
+(continue to block 9). End with: Verify first: the three notes I should check.
+```
+
+**Step 5 — Refine it together**
+
+- Go block by block, S to E: is every message honest, every DRI named (with a backup owner), every guardrail real, every review metric measurable?
+- Add one AI-policy rule and a monthly token budget to Guardrails & Judgement, and name where each agent's playbook lives so it survives staff turnover.
+- Compare with View example or Meridian's demo board (link on the activity card).
+
+**Step 6 — E · Evaluate: judge before you ask**
+
+- Write your group's scale/redesign/stop decision yourselves first, then let Muse attack it. Update the Review Success block.
+
+```text
+Here is my decision on our AI pilot and my reasons [paste your scale/redesign/stop decision and reasons]. Do not give me your answer. Attack my reasoning: list the three weakest points, the evidence I am missing, and one question that would change my mind. Give hints, not a rewritten decision.
+```
+
+Check: Your final decision is in your own words; you can name what changed it.
+
+**Step 7 — Capture your evidence**
+
+- Screenshot view, then Download PNG or PDF. Keep it as your Activity 3 record.
+
+# Bonus Topic — Put Muse to Work: Your Dashboard, Your Deals, Your Ride Plan
+
+Continue from Topic 3. Turn the numbers in your Activity 2 plan and the projects on your Activity 3 board into one interactive dashboard: four KPI cards and a project tracker, built by Meta Muse as a Space and shared with your team on WhatsApp. Then let Muse find a deal and plan a ride. No coding: you describe it and Muse builds it. Checking every number is still your job. This project is self-paced, outside the contact hours and not assessed.
+
+### Step 1: Tune Muse With SOUL.md and MEMORY.md
+
+Two plain-text files shape every answer Muse gives you. SOUL.md is who your Muse is: its core truths, boundaries and personality. MEMORY.md holds the facts about you that Muse has saved; Muse adds to it as you chat. Open either in the Muse app: tap the Assistant icon, then Identity, then Soul (SOUL.md) or Memory (MEMORY.md), edit the text and save.
+
+Add this section at the end of SOUL.md (rules). The line starting with ## is the section heading in the file:
+
+```text
+## When I work on our AI transformation
+- Lead with the number, then one line why.
+- Ask me before you send, post or share.
+- Mark every estimated number.
+- Push back on a KPI with no owner/target.
+```
+
+Add this section at the end of MEMORY.md (facts):
+
+```text
+## Our AI transformation
+- Company: [name], [industry], [staff].
+- Pilot: [process]; DRI: [role].
+- Target: [metric] [from] → [to] by [date].
+- KPIs every Monday: [four KPIs].
+- Projects: [name, owner, stage, due].
+- Never store NRIC, salaries, client names.
+```
+
+Test it: ask “What do you remember about our AI transformation?” and “How will you report a KPI to me?”. To undo, ask Muse “Go back to your default personality” or ask it to forget a topic; Settings, Data Controls, Reset wipes everything and cannot be undone. Store business facts only: no NRIC, salaries or customer names.
+
+*Source: Meta Help Center, How to manage your Muse data: https://www.meta.com/help/superintelligence/2225571704857152/ ; How to customize Muse's personality and memories: https://www.meta.com/help/superintelligence/995796179982326/ (checked 29 November 2026).*
+
+### Step 2: Plan Four KPI Cards and a Project Tracker
+
+| Part | What it shows | Meridian example (fictitious) |
+|---|---|---|
+| KPI card: main result | The pilot metric against baseline and target | 10.7 min per request; target 11 or less; was 18 |
+| KPI card: adoption | How many people use the agent | 77.5% of coordinators |
+| KPI card: quality | The counter-metric you must not break | Complaints 1.7%, kept at or below 2% |
+| KPI card: safety | What the guardrails stopped | 14 actions blocked by guardrails |
+| Project tracker | Project, owner, stage, due, status, next step | Triage agent at scale; client reports next; fault predictor parked |
+
+### Step 3: Ask Muse to Build the Space, Then Share It
+
+Brief Muse in a chat and replace the brackets:
+
+| Prompt to paste into a Muse chat |
+|---|
+| Build me a space called "AI Transformation Dashboard"
+for [company].
+Top row: four KPI cards:
+- [main result: baseline → target]
+- [adoption %]
+- [hours or S$ saved this month]
+- [escalations and blocked actions]
+Each card: value, target, trend arrow, green/amber/red.
+Below: a project tracker with Project, Owner, Stage
+(idea / pilot / scale / parked), Due date, Status and
+Next step. Let me add, edit and tick off projects.
+Use only numbers in my MEMORY.md or pasted here;
+mark estimates. No personal data. Easy to read on a phone. |
+
+- Check every number against its source and refine by chatting (“sort projects by due date”, “flag overdue in red”).
+- Share: copy the Space's share link and post it in your team's WhatsApp group. Anyone with the link can open the Space without a Muse account, so share it only where the numbers may be seen.
+- Before you share: every number has a source and a date; targets match the plan; no personal data, only totals and rates; every project has an owner.
+
+### Worked Example: Meridian’s Space
+
+Meridian’s Space, built in Muse and shared as a link: https://muse.ai/s/meridian-ai-transformation-dashboard-kxl6excsxhcxbma/y7S3e_mQfde8vs5GQAR4Z2mbQbSSdOljvgFAyFKfAIQ . Meridian is fictitious and every figure is synthetic.
+
+*[Figure: Meridian AI transformation dashboard as a Muse Space (fictitious example)]*
+
+### Step 4: Connect Shopee, ShopBack and Grab, Then Run Two Errands
+
+Muse connects to apps through connectors. In Singapore the early partners (Meta, 27 Oct 2026) include Shopee, Grab, Singapore Airlines, Agoda, ShopBack, Klook, Trip.com and Lazada. To connect one, ask Muse (“Connect my Grab”) or tap Settings, then Connectors, tap Connect next to the app, read what it can do, tap Continue and log in. Disconnect any time in Settings, Connectors. Muse checks with you before sensitive actions such as a purchase: keep that approval on for anything that spends money.
+
+| Shopee or Lazada + ShopBack: the best deal under S$100 | Grab: plan your ride |
+|---|---|
+| Compare [wireless earbuds] under S$100
+on Shopee and Lazada: three options.
+Then check ShopBack for cashback.
+Table: store, price, cashback, price
+after cashback. Recommend one, say why.
+Do not buy anything. | Plan my ride with Grab from [pickup]
+to [drop-off] at [time]: car options,
+fare estimate and the pickup point.
+Do not book. I will book it in the
+Grab app after I check the fare. |
+
+Meta says Muse can research products and compare prices before buying on Shopee or Lazada; ShopBack adds cashback on travel and shopping and in-store dining deals; the Grab connector covers GrabMart and GrabDineOut. Ride booking is not on Meta's list, so Muse plans the ride and you book it in the Grab app after checking the fare and the pickup point.
+
+*Source: Meta Newsroom, Muse Is Now Available in Singapore (27 Oct 2026): https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/ ; Meta Help Center, How Muse works with Connectors: https://www.meta.com/help/superintelligence/1687253048996149/ (checked 29 November 2026).*
+
+# Glossary
+
+| Term | Meaning |
+|---|---|
+| Agentic AI | A goal-directed AI system that plans, acts with tools, checks results and repeats |
+| AI agent | One AI worker: a model with tools, memory and instructions |
+| Always-on agent | An agent that keeps running and watching between your messages |
+| Dormant data | Unused operational records: calls, chats, tickets, logs, edit history |
+| Company map | A plain-English glossary of business terms, records, relationships and rules for the agent |
+| Decision layer | Model + company map + live navigation + operating system |
+| DRI | Directly Responsible Individual: the one person accountable for an outcome |
+| Ontology-driven agent | An agent whose queries and actions are checked against the entities, relationships and constraints of the business |
+| MCP | Model Context Protocol: a standard way to connect agents to business systems |
+| Outcome contract | Population, baseline, target, owner, counter-metric |
+| TCO | Total cost of ownership over three years |
+| Token | The unit AI models are billed in; about 750 words per 1,000 tokens |
+| Test set | Real, anonymised cases with agreed answers, used to test an agent before anyone relies on it |
+| Capability register | One row per agent: process, owner, backup owner, playbook, controls, measure |
+| Atrophy trap | Losing judgement by always deferring to AI |
+| Codex | OpenAI's coding agent, in ChatGPT and as a desktop app |
+
+# References
+
+- IMDA, Model AI Governance Framework for Agentic AI v1.5 (20 May 2026).
+- Enterprise Singapore, media release on AI initiatives (27 Oct 2026).
+- The Straits Times, 24 Aug 2026: AI agent platform for all public healthcare professionals.
+- Meta Newsroom, Muse in Singapore (27 Oct 2026) and Spaces (6 Nov 2026, https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/); Meta Help, Connectors and Muse data (Soul.md, Memory.md); Klarna press release (Feb 2024).
